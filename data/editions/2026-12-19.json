@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-19",
+  "stories": [
+    {
+      "id": "tiny-shrew",
+      "lang": "en",
+      "section": "Nature",
+      "place": "Colorado, USA",
+      "minutes": 3,
+      "emoji": "🐭",
+      "emoji2": "🏔️",
+      "title": "Scientists find a brand-new animal in America, and it's tiny!",
+      "teaser": "A shrew lighter than a coin is the first new land mammal found in the US since 1938.",
+      "paragraphs": [
+        "Scientists in the US state of Colorado have found a [[species|종 · 같은 종류의 생물]] of animal that nobody had ever named before. It is a tiny shrew, a furry animal that looks a bit like a mouse and eats insects.",
+        "The new shrew is about 3 inches (8 centimeters) long and weighs less than a 500-won coin. Its skull is only about half an inch (just over 1 centimeter)! It is one of the smallest [[mammals|포유류]] known.",
+        "It lives only high up in the San Juan Mountains, about 2,300 to 2,600 meters above the sea. It is very hard to find. The team caught only two in 2024, and they have found nine so far.",
+        "How did they know it was new? A shrew caught back in 2012 had a skull and teeth that looked a little different. The scientists scanned the skull with a special 3D X-ray machine and read its [[DNA|디엔에이 · 생물의 설계도]]. Both [[clues|단서]] said the same thing: this is a new species.",
+        "It is called the Miipʉvʉchi shrew (say “me-poo-VOOCH”). The name comes from a word in the Ute language that means “tiny.” The last new land mammal found in the US before this was a pocket mouse in Texas, back in 1938."
+      ],
+      "idea": {
+        "id": "what-is-a-species",
+        "title": "What makes a species?",
+        "text": [
+          "A **species** is a group of living things that are alike and can have babies together. Lions are one species, and tigers are another.",
+          "Some species look almost the same on the outside. Scientists tell them apart by looking closely at their bodies, like skulls and teeth, and by reading their DNA, the instructions inside every living thing.",
+          "Scientists still find new species every year, often small ones that are easy to miss."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "A shrew is a kind of insect.",
+              "answer": false,
+              "why": "A shrew is a mammal with fur. It eats insects!"
+            },
+            {
+              "text": "Two animals can look almost the same but be different species.",
+              "answer": true,
+              "why": "That's why the scientists checked the shrew's DNA."
+            },
+            {
+              "text": "DNA helped show that the shrew was a new species.",
+              "answer": true,
+              "why": "DNA is like a code that is a little different for each species."
+            },
+            {
+              "text": "The new shrew lives all over America.",
+              "answer": false,
+              "why": "It lives only in one small, high part of Colorado's mountains."
+            }
+          ],
+          "done": "Great thinking, scientist! 🔬"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What kind of animal did the scientists find?",
+          "options": [
+            "A shrew",
+            "A bat",
+            "A frog"
+          ],
+          "answer": 0,
+          "why": "It's a tiny shrew, a mouse-like animal that eats insects."
+        },
+        {
+          "q": "Which clues showed it was a new species?",
+          "options": [
+            "Its color and its smell",
+            "Its skull, teeth and DNA",
+            "Its footprints in the snow"
+          ],
+          "answer": 1,
+          "why": "Its skull and teeth looked different, and its DNA proved it."
+        },
+        {
+          "q": "Before this, when was a new land mammal last found in the US?",
+          "options": [
+            "1938",
+            "2012",
+            "2024"
+          ],
+          "answer": 0,
+          "why": "A pocket mouse was found in Texas in 1938."
+        }
+      ],
+      "think": "If you found a brand-new animal, what would you name it, and why?",
+      "sources": [
+        {
+          "name": "CU Boulder Today",
+          "url": "https://www.colorado.edu/today/node/57278"
+        },
+        {
+          "name": "CNN via CTV News",
+          "url": "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/"
+        }
+      ]
+    },
+    {
+      "id": "cold-saturday",
+      "lang": "ko",
+      "section": "날씨",
+      "place": "서울 · 강원",
+      "minutes": 3,
+      "emoji": "🥶",
+      "emoji2": "❄️",
+      "title": "토요일 아침 꽁꽁! 일요일엔 강원 산지에 눈 펑펑",
+      "teaser": "북서쪽에서 찬 공기가 내려와 서울은 영하 4도까지 떨어져요.",
+      "paragraphs": [
+        "오늘 토요일 아침, 전국 대부분 지역의 기온이 [[영하|below zero (°C)]]로 떨어졌어요. 아침 최저기온은 영하 8도에서 영하 3도 사이로 예보됐어요. 서울은 영하 4도, 춘천은 영하 6도예요.",
+        "바람도 강하게 불어서 실제 기온보다 더 춥게 느껴질 거예요. 이렇게 몸으로 느끼는 추위를 [[체감온도|wind chill · feels-like temperature]]라고 해요.",
+        "왜 이렇게 추울까요? 북서쪽에서 아주 차가운 공기가 내려왔기 때문이에요. 우리나라의 북서쪽에는 겨울에 아주 추운 넓은 땅, 시베리아가 있어요.",
+        "내일 일요일에는 남쪽 바다를 지나가는 [[저기압|low-pressure system · 비나 눈을 부르는 공기]] 때문에 강원 산지에 눈이 5~15cm, 많은 곳은 20cm 넘게 올 수 있어요. 강원 동해안에도 1~3cm쯤 쌓일 수 있대요.",
+        "밖에 나갈 때는 모자와 장갑을 꼭 챙기세요!"
+      ],
+      "idea": {
+        "id": "air-masses",
+        "title": "공기에도 고향이 있어요",
+        "text": [
+          "넓은 땅이나 바다 위에 오래 머문 공기는 그곳을 닮아요. 차가운 땅 위의 공기는 차갑고 메마른 공기가 되고, 따뜻한 바다 위의 공기는 따뜻하고 축축해져요. 이런 커다란 공기 덩어리를 **기단**이라고 해요.",
+          "겨울에는 북서쪽 시베리아에서 온 차갑고 메마른 공기가 우리나라로 불어와요. 그래서 겨울바람은 춥고 건조해요.",
+          "여름에는 남동쪽 바다에서 온 따뜻하고 축축한 공기 때문에 덥고 비가 많이 와요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "이 공기는 어디에서 왔을까?",
+          "choices": [
+            "차가운 북쪽 땅",
+            "따뜻한 남쪽 바다"
+          ],
+          "items": [
+            {
+              "text": "꽁꽁 춥고 건조한 겨울바람",
+              "answer": "차가운 북쪽 땅"
+            },
+            {
+              "text": "후덥지근하고 축축한 여름 공기",
+              "answer": "따뜻한 남쪽 바다"
+            },
+            {
+              "text": "입김이 하얗게 나오는 추운 아침",
+              "answer": "차가운 북쪽 땅"
+            },
+            {
+              "text": "장마철에 비를 가득 머금은 공기",
+              "answer": "따뜻한 남쪽 바다"
+            }
+          ],
+          "done": "공기의 고향을 다 맞혔어요! 🌬️"
+        }
+      },
+      "quiz": [
+        {
+          "q": "토요일 아침 서울의 기온은 몇 도로 예보됐나요?",
+          "options": [
+            "영하 4도",
+            "영상 10도",
+            "영하 20도"
+          ],
+          "answer": 0,
+          "why": "서울은 영하 4도, 춘천은 영하 6도로 예보됐어요."
+        },
+        {
+          "q": "'체감온도'는 무엇일까요?",
+          "options": [
+            "몸으로 느끼는 추위나 더위",
+            "물이 끓는 온도",
+            "냉장고 안의 온도"
+          ],
+          "answer": 0,
+          "why": "바람이 세게 불면 체감온도는 실제 기온보다 더 낮아져요."
+        },
+        {
+          "q": "이번 추위를 몰고 온 찬 공기는 어느 쪽에서 왔나요?",
+          "options": [
+            "남동쪽",
+            "북서쪽",
+            "바로 위쪽 하늘"
+          ],
+          "answer": 1,
+          "why": "겨울에는 북서쪽의 차가운 공기가 내려와요."
+        }
+      ],
+      "think": "추운 날 몸을 따뜻하게 하는 나만의 방법은 뭐예요?",
+      "sources": [
+        {
+          "name": "강원도민일보",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2092487"
+        }
+      ]
+    },
+    {
+      "id": "africa-splitting",
+      "lang": "en",
+      "section": "Earth",
+      "place": "Kenya and Ethiopia",
+      "minutes": 3,
+      "emoji": "🌍",
+      "emoji2": "🪨",
+      "title": "Africa is slowly splitting apart",
+      "teaser": "Under Kenya and Ethiopia, the ground is stretching so thin that a new ocean could form, in millions of years.",
+      "paragraphs": [
+        "Deep under eastern Africa, the ground is being pulled apart. Scientists say part of the [[crust|지각 · 지구의 겉껍질]], Earth's rocky outer skin, is stretching thin.",
+        "It is happening in a place called the Turkana Rift, on the border of Kenya and Ethiopia. A [[rift|열곡 · 땅이 갈라진 긴 골짜기]] is a long crack where land is pulling apart.",
+        "Earth's crust is usually about 30 kilometers thick. But in one part of the Turkana Rift, it is only about 13 kilometers thick. Scientists call this “necking,” because the crust gets narrow, like the neck of a bottle.",
+        "Scientists at Columbia University in New York found that this necking has been going on for about 4 million years. They say it is the first time anyone has seen this step of a [[continent|대륙]] breaking up while it is happening.",
+        "Don't worry, nobody will notice it tomorrow! It happens very, very slowly. But over millions of years, the crack could fill with seawater and become a new ocean."
+      ],
+      "idea": {
+        "id": "plate-tectonics",
+        "title": "The ground under us is moving (slowly!)",
+        "text": [
+          "Earth's outer skin is broken into giant pieces called **plates**, like the shell of a cracked egg.",
+          "The plates sit on hot, soft rock and move about as fast as your fingernails grow.",
+          "When plates pull apart, rifts and new oceans form. When they push together, mountains rise up."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Tap the steps of a continent splitting, in order.",
+          "items": [
+            "The ground starts to stretch.",
+            "The crust gets thin (necking).",
+            "A long crack, a rift, opens up.",
+            "Seawater flows in and a new ocean begins."
+          ],
+          "done": "That's how an ocean is born! 🌊"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Where is the Turkana Rift?",
+          "options": [
+            "Kenya and Ethiopia, in Africa",
+            "Japan, in Asia",
+            "Brazil, in South America"
+          ],
+          "answer": 0,
+          "why": "It's on the border of Kenya and Ethiopia, in eastern Africa."
+        },
+        {
+          "q": "How thick is the crust in the thinnest part of the rift?",
+          "options": [
+            "About 13 kilometers",
+            "About 30 kilometers",
+            "About 1 meter"
+          ],
+          "answer": 0,
+          "why": "Crust is usually about 30 km thick, but here it's only about 13 km."
+        },
+        {
+          "q": "How long could it take for a new ocean to form there?",
+          "options": [
+            "One week",
+            "Ten years",
+            "Millions of years"
+          ],
+          "answer": 2,
+          "why": "Plates move very slowly, so it takes millions of years."
+        }
+      ],
+      "think": "Would you like to live next to a brand-new ocean? Why or why not?",
+      "sources": [
+        {
+          "name": "Science News Explores",
+          "url": "https://www.snexplores.org/article/earth-crust-africa-continent-splitting"
+        }
+      ]
+    },
+    {
+      "id": "dongji",
+      "lang": "ko",
+      "section": "문화",
+      "place": "한국",
+      "minutes": 3,
+      "emoji": "🌙",
+      "emoji2": "🥣",
+      "title": "다음 주 화요일은 동지! 밤이 가장 긴 날",
+      "teaser": "12월 22일 동지에는 1년 중 낮이 가장 짧아요. 이날 팥죽을 먹는 이유도 알아봐요.",
+      "paragraphs": [
+        "다음 주 화요일, 12월 22일은 [[동지|winter solstice]]예요. 동지는 1년 중에 밤이 가장 길고 낮이 가장 짧은 날이에요. 한국천문연구원 달력에 따르면 올해 동지는 22일 새벽 5시 50분이에요.",
+        "옛날 사람들은 동지를 '해가 다시 살아나는 날'로 생각했어요. 동지가 지나면 낮이 조금씩 다시 길어지기 때문이에요.",
+        "동지에는 붉은 [[팥|red beans]]으로 만든 팥죽을 먹는 풍습이 있어요. 옛날 사람들은 붉은색이 나쁜 기운을 쫓아 준다고 믿었대요.",
+        "그런데 동지가 [[음력|lunar calendar · 달을 기준으로 한 달력]]으로 며칠인지에 따라 먹는 음식이 달라지기도 해요. 음력 10일 전에 오는 애동지에는 팥죽 대신 팥떡을 먹는 집이 많아요. 올해 동지는 음력 11월 14일이라 '중동지'예요. 그래서 팥죽을 먹어도 괜찮대요."
+      ],
+      "idea": {
+        "id": "earth-tilt-seasons",
+        "title": "왜 겨울에는 낮이 짧을까?",
+        "text": [
+          "지구는 팽이처럼 **비스듬히 기울어진 채** 해의 둘레를 돌아요.",
+          "겨울에는 우리나라가 있는 지구의 북쪽이 해에서 먼 쪽으로 기울어서, 햇빛이 비스듬하게 들어와요. 그래서 낮이 짧고 날씨가 추워요.",
+          "여름에는 반대로 해 쪽으로 기울어서 낮이 길고 더워요. 지구 반대편 호주는 지금이 여름이에요!"
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞을까, 아닐까?",
+          "items": [
+            {
+              "text": "동지에는 1년 중 밤이 가장 길어요.",
+              "answer": true,
+              "why": "그래서 동지에는 낮이 가장 짧아요."
+            },
+            {
+              "text": "동지가 지나면 낮이 점점 짧아져요.",
+              "answer": false,
+              "why": "동지가 지나면 낮이 조금씩 길어져요."
+            },
+            {
+              "text": "지구가 기울어져 있어서 계절이 생겨요.",
+              "answer": true,
+              "why": "기울어진 채 해를 돌기 때문에 햇빛을 받는 양이 달라져요."
+            },
+            {
+              "text": "지금 호주는 겨울이에요.",
+              "answer": false,
+              "why": "남쪽에 있는 호주는 지금 여름이에요."
+            }
+          ],
+          "done": "지구 박사가 됐어요! 🌏"
+        }
+      },
+      "quiz": [
+        {
+          "q": "올해 동지는 며칠인가요?",
+          "options": [
+            "12월 22일",
+            "12월 25일",
+            "1월 1일"
+          ],
+          "answer": 0,
+          "why": "올해 동지는 12월 22일 화요일이에요."
+        },
+        {
+          "q": "동지에 먹는 대표적인 음식은?",
+          "options": [
+            "떡국",
+            "팥죽",
+            "송편"
+          ],
+          "answer": 1,
+          "why": "떡국은 설날, 송편은 추석에 먹어요."
+        },
+        {
+          "q": "동지가 지나면 낮은 어떻게 될까요?",
+          "options": [
+            "점점 길어져요",
+            "점점 짧아져요",
+            "똑같아요"
+          ],
+          "answer": 0,
+          "why": "그래서 옛날 사람들은 동지를 해가 다시 살아나는 날이라고 했어요."
+        }
+      ],
+      "think": "1년 중 밤이 가장 긴 날, 너라면 무엇을 하고 싶어?",
+      "sources": [
+        {
+          "name": "위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1181194"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "solstice",
+    "say": "SOL-stis",
+    "other": "동지 · 하지",
+    "meaning": "The day of the year with the longest night (in winter) or the longest day (in summer).",
+    "example": "This year, the winter solstice in Korea is on December 22."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "There are about 400 kinds of shrews in the world, and 11 of them live in Colorado."
+  }
+}
