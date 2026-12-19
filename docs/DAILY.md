@@ -72,7 +72,9 @@ different story.
 
 **Output**
 - Follow the shape of `data/editions/2026-12-19.json` exactly.
-- Save the draft as `/mnt/project-files/news-drafts/YYYY-MM-DD.json`.
+- Save the draft as `/mnt/project-files/news-drafts/YYYY-MM-DD.json`. If that folder isn't available,
+  say so in the message to Sung and list each story's source article, so the same paper can be
+  rebuilt and checked after he approves.
 - Run `node scripts/validate.mjs /mnt/project-files/news-drafts/YYYY-MM-DD.json` (from a clone of
   this repo) and fix every problem it lists.
 - Do **not** publish, commit or push. The draft waits for Sung.
