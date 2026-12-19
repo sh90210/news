@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "id": "blue-rose",
+      "lang": "en",
+      "section": "Science",
+      "place": "Kyoto, Japan",
+      "minutes": 3,
+      "emoji": "🌹",
+      "emoji2": "💙",
+      "title": "At last, a rose that is truly blue!",
+      "teaser": "Scientists in Japan worked for more than 20 years to make a real blue rose.",
+      "paragraphs": [
+        "Roses come in red, pink, yellow and white, but never blue. Now scientists in Japan say they have made a rose that is truly blue for the first time.",
+        "Why was it so hard? Roses can make red and yellow [[pigments|pigment]], the colors inside petals. But they don't have the [[genes|gene]] needed to make blue.",
+        "Scientists at a company called Suntory, in Kyoto, gave a light pink rose four new genes taken from other blue flowers. One gene helped the rose make blue pigment. Three more made helper [[molecules|molecule]] that make the blue look deeper.",
+        "Back in 2004, the same team tried once before, but that rose came out purple. This time, the roses bloomed blue for seven years in greenhouses in Japan. A flower color chart calls the color “violet blue.”",
+        "Nobody has said yet when people will be able to buy one."
+      ],
+      "words": {
+        "pigment": {
+          "word": "pigment",
+          "say": "PIG-ment",
+          "ko": "색소: 물체에 색을 내는 물질",
+          "en": "A natural substance that gives something its color.",
+          "example": "Carrots are orange because of a pigment inside them."
+        },
+        "gene": {
+          "word": "gene",
+          "say": "JEEN",
+          "ko": "유전자: 생물이 어떻게 생기고 자랄지 알려 주는 작은 설명서",
+          "en": "A tiny set of instructions inside living things that decides things like color.",
+          "example": "Genes decide the color of a cat's fur."
+        },
+        "molecule": {
+          "word": "molecule",
+          "say": "MOL-uh-kyool",
+          "ko": "분자: 물질을 이루는 아주아주 작은 알갱이",
+          "en": "A super-tiny bit of a substance, far too small to see.",
+          "example": "One drop of water has billions of water molecules."
+        }
+      },
+      "idea": {
+        "id": "genes-are-recipes",
+        "title": "Genes are like recipes",
+        "text": [
+          "Every living thing has **genes**. A gene is like a recipe that tells a cell how to make something, like a color.",
+          "Scientists can sometimes move a recipe from one living thing to another. That's how the rose got recipes for blue from other flowers.",
+          "Your genes came from your parents. That's why children often look a bit like their mom or dad."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Tap the steps the scientists took, in order.",
+          "items": [
+            "Start with a light pink rose.",
+            "Add genes from blue flowers.",
+            "The rose makes blue pigment and helper molecules.",
+            "Blue flowers bloom!"
+          ],
+          "done": "You grew a blue rose! 💙"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Why couldn't roses be blue before?",
+          "options": [
+            "They didn't have the genes for blue",
+            "Blue paint washed off",
+            "It was too cold"
+          ],
+          "answer": 0,
+          "why": "Roses can make red and yellow pigments, but not blue ones."
+        },
+        {
+          "q": "How many new genes did the scientists add?",
+          "options": [
+            "One",
+            "Four",
+            "Ten"
+          ],
+          "answer": 1,
+          "why": "Four genes from other blue flowers."
+        },
+        {
+          "q": "What color did the rose from 2004 turn out?",
+          "options": [
+            "Orange",
+            "Green",
+            "Purple"
+          ],
+          "answer": 2,
+          "why": "It came out purple, not blue."
+        }
+      ],
+      "think": "If you could make a flower any color, what color would you choose, and why?",
+      "sources": [
+        {
+          "name": "Science News Explores",
+          "url": "https://www.snexplores.org/article/true-blue-rose-flower-genes"
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-championship",
+      "lang": "ko",
+      "section": "스포츠",
+      "place": "충북 제천",
+      "minutes": 3,
+      "emoji": "🏓",
+      "emoji2": "🏆",
+      "title": "탁구 최강자를 가려라! 종합탁구선수권 23일 시작",
+      "teaser": "우리나라 탁구 1등을 뽑는 대회가 다음 주 수요일 제천에서 열려요.",
+      "paragraphs": [
+        "우리나라에서 탁구를 가장 잘하는 선수를 뽑는 대회가 열려요. '전국남녀종합탁구선수권대회'가 12월 23일부터 29일까지 충북 제천체육관에서 열려요. 올해로 80번째 대회예요.",
+        "이 대회의 남자 [[단식]]과 여자 단식에서 우승하는 선수는 내년 [[국가대표]]로 자동으로 뽑혀요. 그래서 선수들이 아주 열심히 준비하고 있어요.",
+        "남자 단식에서는 지난번 우승자 오준성 선수가 또 한 번 우승에 도전해요. 여자 단식에는 지난번 우승자 주천희 선수가 나와요.",
+        "남자와 여자가 한 팀이 되어 겨루는 혼합복식에서는 신유빈·임종훈 선수가 [[2연패]]에 도전해요. 경기는 MBC스포츠플러스와 대한탁구협회 유튜브 채널에서 볼 수 있어요."
+      ],
+      "words": {
+        "단식": {
+          "word": "단식",
+          "ko": "한 사람과 한 사람이 겨루는 경기",
+          "en": "Singles: a match with one player on each side.",
+          "example": "단식 경기에서는 혼자서 모든 공을 받아 넘겨야 해요."
+        },
+        "국가대표": {
+          "word": "국가대표",
+          "ko": "나라를 대표해서 세계 대회에 나가는 선수",
+          "en": "National team player: an athlete chosen to play for their country.",
+          "example": "형은 커서 축구 국가대표가 되고 싶대요."
+        },
+        "2연패": {
+          "word": "2연패",
+          "ko": "두 번 연속으로 우승하는 것 (여기서 '패'는 '으뜸이 된다'는 뜻이에요)",
+          "en": "Winning the championship two times in a row.",
+          "example": "우리 반 피구 팀이 2연패를 했어요!"
+        }
+      },
+      "idea": {
+        "id": "tournament",
+        "title": "토너먼트는 어떻게 우승자를 뽑을까?",
+        "text": [
+          "큰 대회는 **토너먼트** 방식으로 우승자를 뽑을 때가 많아요. 두 선수가 겨뤄서 이긴 사람만 다음 경기에 나가요.",
+          "경기를 한 번 할 때마다 남은 선수가 절반으로 줄어요. 16명이 겨루면 다음에는 8명, 그다음에는 4명, 그리고 2명이 남아요.",
+          "마지막 두 사람이 겨루는 경기가 **결승**이고, 결승에서 이긴 사람이 우승해요."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "토너먼트 순서대로 눌러 보세요.",
+          "items": [
+            "16강",
+            "8강",
+            "준결승 (4강)",
+            "결승"
+          ],
+          "done": "결승까지 올라갔어요! 🏓"
+        }
+      },
+      "quiz": [
+        {
+          "q": "종합탁구선수권대회는 어디에서 열리나요?",
+          "options": [
+            "부산",
+            "충북 제천",
+            "제주"
+          ],
+          "answer": 1,
+          "why": "충북 제천체육관에서 12월 23일부터 29일까지 열려요."
+        },
+        {
+          "q": "단식에서 우승하면 어떤 혜택이 있나요?",
+          "options": [
+            "내년 국가대표로 자동으로 뽑혀요",
+            "새 탁구대를 받아요",
+            "시험을 안 봐도 돼요"
+          ],
+          "answer": 0,
+          "why": "남녀 단식 우승자는 내년 국가대표로 자동 선발돼요."
+        },
+        {
+          "q": "신유빈·임종훈 선수가 도전하는 '2연패'의 뜻은?",
+          "options": [
+            "두 명이 함께 지는 것",
+            "두 번 연속으로 지는 것",
+            "두 번 연속으로 우승하는 것"
+          ],
+          "answer": 2,
+          "why": "여기서 '패'는 으뜸이 된다는 뜻이라서, 2연패는 두 번 연속 우승이에요."
+        }
+      ],
+      "think": "너라면 탁구, 축구, 농구 중 어떤 종목의 국가대표가 되고 싶어? 왜?",
+      "sources": [
+        {
+          "name": "서울신문",
+          "url": "https://www.seoul.co.kr/news/sport/table-tennis/2026/12/18/20261218500309"
+        }
+      ]
+    },
+    {
+      "id": "japan-interest-rate",
+      "lang": "en",
+      "section": "Money",
+      "place": "Tokyo, Japan",
+      "minutes": 3,
+      "emoji": "🏦",
+      "emoji2": "💴",
+      "title": "Japan's big bank makes borrowing money cost a little more",
+      "teaser": "Japan's central bank raised its interest rate to 1.5%, the highest in about 31 years.",
+      "paragraphs": [
+        "When you borrow money, you usually have to pay back a little extra. That extra money is called [[interest]].",
+        "On Friday, December 18, the Bank of Japan raised its main interest rate from 1.25% to 1.5%. That is the highest it has been in about 31 years. The Bank of Japan is Japan's [[central bank]], the bank in charge of the country's money.",
+        "Why? Prices in Japan are going up. Things cost 2.5% more than a year before, and electricity costs about 10% more. When prices keep rising like this, it's called [[inflation]].",
+        "Making borrowing cost more can slow down rising prices, because people and companies borrow and spend a little less. This was the bank's third rate rise this year. It will decide again on January 22."
+      ],
+      "words": {
+        "interest": {
+          "word": "interest",
+          "say": "IN-trest",
+          "ko": "이자: 돈을 빌리거나 은행에 맡길 때 더 붙는 돈",
+          "en": "Extra money you pay when you borrow, or get when you save in a bank.",
+          "example": "I saved 10,000 won, and the bank gave me 200 won of interest."
+        },
+        "central bank": {
+          "word": "central bank",
+          "say": "SEN-trul bank",
+          "ko": "중앙은행: 한 나라의 돈을 관리하는 은행 (우리나라는 한국은행)",
+          "en": "The main bank of a country, which looks after its money.",
+          "example": "Korea's central bank is the Bank of Korea."
+        },
+        "inflation": {
+          "word": "inflation",
+          "say": "in-FLAY-shun",
+          "ko": "인플레이션: 물건 값이 전체적으로 계속 오르는 것",
+          "en": "When the prices of many things keep going up over time.",
+          "example": "Because of inflation, a snack that cost 1,000 won now costs 1,200 won."
+        }
+      },
+      "idea": {
+        "id": "interest-rates",
+        "title": "Interest: the price of borrowing money",
+        "text": [
+          "Borrowing money isn't free. **Interest** is the extra money a borrower pays for using someone else's money.",
+          "When interest rates go up, borrowing costs more, so people usually borrow and spend less. Savers usually earn a little more on money they keep in the bank.",
+          "That's why central banks raise interest rates when prices rise too fast, and lower them when they want people to spend more."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "Interest rates went up. Who usually pays more, and who earns more?",
+          "choices": [
+            "Pays more 💸",
+            "Earns more 💰"
+          ],
+          "items": [
+            {
+              "text": "A family paying back a loan for their house",
+              "answer": "Pays more 💸"
+            },
+            {
+              "text": "A kid with money in a savings account",
+              "answer": "Earns more 💰"
+            },
+            {
+              "text": "A company that borrowed money to build a factory",
+              "answer": "Pays more 💸"
+            },
+            {
+              "text": "Grandma's money saved in the bank",
+              "answer": "Earns more 💰"
+            }
+          ],
+          "done": "You think like a banker! 🏦"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What is interest?",
+          "options": [
+            "A kind of coin",
+            "Extra money paid when you borrow",
+            "A bank's building"
+          ],
+          "answer": 1,
+          "why": "Interest is the extra you pay back when you borrow money."
+        },
+        {
+          "q": "What is Japan's new interest rate?",
+          "options": [
+            "1.5%",
+            "15%",
+            "0.5%"
+          ],
+          "answer": 0,
+          "why": "It went up from 1.25% to 1.5%."
+        },
+        {
+          "q": "Why did the bank raise its rate?",
+          "options": [
+            "It was the bank's birthday",
+            "It wanted to print more coins",
+            "Prices in Japan are going up"
+          ],
+          "answer": 2,
+          "why": "Prices rose 2.5% in a year, so the bank wants to slow them down."
+        }
+      ],
+      "think": "If you lent a friend 10,000 won, would it be fair to ask for a little extra back? Why or why not?",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "snowy-sunday",
+      "lang": "ko",
+      "section": "날씨",
+      "place": "강원 산지",
+      "minutes": 3,
+      "emoji": "🥶",
+      "emoji2": "☃️",
+      "title": "오늘 아침 꽁꽁! 강원 산지에는 눈이 펑펑",
+      "teaser": "서울 아침 기온은 영하 5도, 강원 산지에는 20cm 넘게 눈이 쌓일 수 있어요.",
+      "paragraphs": [
+        "일요일인 오늘 아침도 꽁꽁 추워요. 아침 최저기온은 영하 9도에서 영상 2도 사이로 예보됐어요. 서울과 춘천은 영하 5도예요. 낮에도 2~7도 정도로 쌀쌀해요.",
+        "강원 [[산지]]에는 눈이 5~15cm, 많은 곳은 20cm 넘게 쌓일 수 있어요. 한 시간에 1~3cm씩 무거운 눈이 내릴 수도 있대요. 이렇게 땅에 쌓인 눈의 깊이를 [[적설량]]이라고 해요.",
+        "경상도 바닷가와 제주에는 바람이 시속 70km보다 세게 불 수 있어요. 달리는 자동차만큼 빠른 바람이에요! 이런 센 바람을 [[강풍]]이라고 해요.",
+        "눈과 비가 오는 곳은 길이 미끄러우니 걸을 때 조심하세요. 내일 월요일에도 강원 동해안에는 눈이 1~5cm 더 올 수 있어요."
+      ],
+      "words": {
+        "산지": {
+          "word": "산지",
+          "ko": "산이 많이 모여 있는 높은 땅",
+          "en": "Mountain area: high land with many mountains.",
+          "example": "산지에는 평지보다 눈이 더 많이 와요."
+        },
+        "적설량": {
+          "word": "적설량",
+          "ko": "땅에 쌓인 눈의 깊이",
+          "en": "Snow depth: how deep the snow on the ground is.",
+          "example": "오늘 우리 동네 적설량은 5cm예요."
+        },
+        "강풍": {
+          "word": "강풍",
+          "ko": "아주 세게 부는 바람",
+          "en": "Strong wind; a gale.",
+          "example": "강풍 때문에 우산이 뒤집혔어요."
+        }
+      },
+      "idea": {
+        "id": "altitude-temperature",
+        "title": "높이 올라갈수록 왜 더 추울까?",
+        "text": [
+          "산꼭대기는 산 아래보다 더 추워요. 보통 100m 올라갈 때마다 기온이 0.6도쯤 내려가요.",
+          "공기는 위로 올라가면 부풀면서 차가워지기 때문이에요.",
+          "그래서 같은 날에도 산 아래에는 비가 오고 산 위에는 눈이 내릴 수 있어요. 강원 산지에 눈이 많이 쌓이는 이유 중 하나예요."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞을까, 아닐까?",
+          "items": [
+            {
+              "text": "산꼭대기는 산 아래보다 보통 더 따뜻해요.",
+              "answer": false,
+              "why": "높이 올라갈수록 더 추워요."
+            },
+            {
+              "text": "100m 올라가면 기온이 0.6도쯤 내려가요.",
+              "answer": true,
+              "why": "그래서 높은 산 위는 늘 더 추워요."
+            },
+            {
+              "text": "같은 날 산 아래는 비, 산 위는 눈이 올 수 있어요.",
+              "answer": true,
+              "why": "산 위가 더 추워서 비 대신 눈이 내려요."
+            },
+            {
+              "text": "오늘 서울 아침 기온은 영상 10도예요.",
+              "answer": false,
+              "why": "서울은 영하 5도로 예보됐어요."
+            }
+          ],
+          "done": "날씨 박사가 됐어요! ⛰️"
+        }
+      },
+      "quiz": [
+        {
+          "q": "강원 산지에는 많은 곳에 눈이 얼마나 쌓일 수 있나요?",
+          "options": [
+            "1cm",
+            "20cm 넘게",
+            "1m 넘게"
+          ],
+          "answer": 1,
+          "why": "5~15cm, 많은 곳은 20cm 넘게 쌓일 수 있어요."
+        },
+        {
+          "q": "'강풍'은 무슨 뜻일까요?",
+          "options": [
+            "아주 세게 부는 바람",
+            "따뜻한 바람",
+            "바람이 없는 날"
+          ],
+          "answer": 0,
+          "why": "경상도 바닷가와 제주에 강풍이 불 수 있어요."
+        },
+        {
+          "q": "오늘 서울의 아침 기온은?",
+          "options": [
+            "영상 5도",
+            "영하 15도",
+            "영하 5도"
+          ],
+          "answer": 2,
+          "why": "서울과 춘천은 아침에 영하 5도로 예보됐어요."
+        }
+      ],
+      "think": "눈이 20cm 쌓이면 무엇을 하고 놀고 싶어?",
+      "sources": [
+        {
+          "name": "더페어 (기상청 예보)",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98198"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "이자",
+    "other": "interest",
+    "meaning": "돈을 빌리거나 은행에 맡길 때 더 붙는 돈. Extra money you pay when you borrow, or get when you save.",
+    "example": "은행에 돈을 맡기면 조금씩 이자가 붙어요."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "The new blue roses kept blooming blue for seven years in greenhouses in Japan and three years in fields in Colombia."
+  }
+}
