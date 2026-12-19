@@ -7,13 +7,16 @@ Sung approves it, and only then is it published to this repo (GitHub Pages serve
 
 Write **tomorrow's** paper (date = tomorrow in Asia/Seoul).
 
-**Mix**
-- 4 stories: 2 in English from English-language sources, 2 in Korean from Korean-language sources.
-  Order them EN, KO, EN, KO.
-- 4 different sections. Rotate through: Nature, Science, Space, Earth, Weather, World, Korea,
-  Culture, Money, Tech, Sports, Health (Korean stories use Korean names: 자연, 과학, 우주, 지구, 날씨,
-  세계, 한국, 문화, 경제, 기술, 스포츠, 건강). Across a week, include Money, World and Sports (soccer
-  is Theo's favourite).
+**Mix (Sung's rule: always exactly 4 stories)**
+- 1 **money** story (section `Money`, or `경제` in Korean): money, prices, saving, jobs, trade, companies.
+  Explain the idea behind it simply (supply and demand, interest, why prices go up).
+- 1 **sports** story (section `Sports`, or `스포츠` in Korean). Soccer is Theo's favourite, but any
+  sport is fine when it's the better story.
+- 2 more stories you pick from the day's news, from any other sections: Nature, Science, Space,
+  Earth, Weather, World, Korea, Culture, Tech, Health (자연, 과학, 우주, 지구, 날씨, 세계, 한국, 문화,
+  기술, 건강).
+- Always 2 in English from English-language sources and 2 in Korean from Korean-language sources.
+  Money and sports can be in either language; order the four EN, KO, EN, KO.
 - Prefer news from the last 3 days. Look at the last few papers in `data/editions/` so topics
   and Big Ideas don't repeat.
 
@@ -35,8 +38,21 @@ Write **tomorrow's** paper (date = tomorrow in Asia/Seoul).
   words; never copy sentences.
 - 3rd-grade level. Short sentences. 4 or 5 paragraphs, each under about 60 words.
 - Use metric units, Korean won and Korea time where it helps ("lighter than a 500-won coin").
-- Mark 2 to 6 hard words as `[[word|meaning]]`. In English stories the meaning is Korean; in Korean
-  stories it is English. `**bold**` is allowed. No HTML.
+- Mark 2 to 6 hard words with `[[word]]`. They show in bold, and a tap opens a word card. Every
+  marked word needs an entry in the story's `words` list:
+  ```json
+  "words": {
+    "species": { "word": "species", "say": "SPEE-sheez",
+      "ko": "종: 생김새가 비슷하고 서로 새끼를 낳을 수 있는 생물의 무리",
+      "en": "A group of living things that are alike and can have babies together.",
+      "example": "Lions and tigers are two different species." }
+  }
+  ```
+  `ko` is the meaning in Korean, `en` the meaning in English (both short and simple for a
+  9-year-old), and `example` is a new sentence of your own that uses the word, in the story's
+  language. `say` (pronunciation) is for English words only. If the word in the text differs from
+  the entry (plural, verb form), write `[[mammals|mammal]]`. `**bold**` is allowed for other key
+  words. No HTML.
 - **Big Idea**: the lasting concept behind the news (supply and demand, plate tectonics, air masses,
   what a species is...). 1 to 3 short paragraphs of school-level knowledge, plus one activity:
   - `sort`: 2 or 3 `choices`, 3 to 6 items each with an `answer` that is one of the choices.

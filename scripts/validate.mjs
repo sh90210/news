@@ -2,15 +2,24 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
+const MONEY = ['money', 'finance', '경제', '돈', '금융'];
+const SPORTS = ['sports', '스포츠'];
+
 export function validate(e) {
   const errs = [];
   const need = (cond, msg) => { if (!cond) errs.push(msg); };
   const str = (v) => typeof v === 'string' && v.trim().length > 0;
   need(/^\d{4}-\d{2}-\d{2}$/.test(e.date || ''), 'date must be YYYY-MM-DD');
-  need(Array.isArray(e.stories) && e.stories.length >= 3 && e.stories.length <= 5, 'need 3 to 5 stories');
+  need(Array.isArray(e.stories) && e.stories.length === 4, 'need exactly 4 stories');
   const stories = e.stories || [];
   const en = stories.filter((s) => s.lang === 'en').length, ko = stories.filter((s) => s.lang === 'ko').length;
-  need(en >= 1 && ko >= 1 && Math.abs(en - ko) <= 1, `keep English and Korean balanced (en ${en}, ko ${ko})`);
+  need(en === 2 && ko === 2, `need 2 English and 2 Korean stories (en ${en}, ko ${ko})`);
+  // From Dec 20, 2026 every paper has one money story and one sports story.
+  if ((e.date || '') >= '2026-12-20') {
+    const sec = stories.map((s) => String(s.section || '').toLowerCase());
+    need(sec.filter((x) => MONEY.includes(x)).length === 1, 'need exactly one money story (section Money or 경제)');
+    need(sec.filter((x) => SPORTS.includes(x)).length === 1, 'need exactly one sports story (section Sports or 스포츠)');
+  }
   const ids = new Set();
   stories.forEach((s, i) => {
     const w = `story ${i + 1}`;
@@ -24,8 +33,13 @@ export function validate(e) {
       need((p.match(/\[\[/g) || []).length === (p.match(/\]\]/g) || []).length, `${w}: paragraph ${j + 1} has unbalanced [[ ]]`);
       need(!/<[a-z/]/i.test(p), `${w}: paragraph ${j + 1} must not contain HTML`);
     });
-    const vocab = (s.paragraphs || []).join(' ').match(/\[\[[^|\]]+\|[^\]]+\]\]/g) || [];
-    need(vocab.length >= 2 && vocab.length <= 6, `${w}: use 2 to 6 [[word|meaning]] words (has ${vocab.length})`);
+    const taps = [...(s.paragraphs || []).join(' ').matchAll(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g)];
+    need(taps.length >= 2 && taps.length <= 6, `${w}: use 2 to 6 [[word]] tap words (has ${taps.length})`);
+    const words = s.words || {};
+    taps.forEach(([, shown, key]) => {
+      const k = key || shown, x = words[k];
+      need(x && str(x.ko) && str(x.en) && str(x.example), `${w}: tap word "${shown}" needs a words["${k}"] entry with ko, en and example`);
+    });
     const id = s.idea;
     need(id && /^[a-z0-9-]{2,60}$/.test(id.id || '') && str(id.title) && Array.isArray(id.text) && id.text.length >= 1, `${w}: idea needs id, title and text[]`);
     const a = id?.activity;

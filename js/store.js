@@ -46,9 +46,11 @@ export const store = {
     while (days.has(localDate(d))) { n++; d.setDate(d.getDate() - 1); }
     return n;
   },
-  collectIdea(idea, date, storyId, lang) {
+  collectIdea(idea, date, storyId, lang, words) {
     if (!idea || !idea.id || state.ideas[idea.id]) return false;
-    state.ideas[idea.id] = { title: idea.title, text: idea.text, date, storyId, lang };
+    const used = {};
+    (idea.text || []).join(' ').replace(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/g, (_, w, k) => { const key = (k && words?.[k]) ? k : w; if (words?.[key]) used[key] = words[key]; });
+    state.ideas[idea.id] = { title: idea.title, text: idea.text, date, storyId, lang, words: used };
     save();
     return true;
   },
