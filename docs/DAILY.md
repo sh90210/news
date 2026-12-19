@@ -3,7 +3,7 @@
 The Theo Times has no server and no API key. A scheduled task in Claude writes each paper,
 Sung approves it, and only then is it published to this repo (GitHub Pages serves it).
 
-## 1. Writing the draft (scheduled task, every evening at 8 PM KST)
+## 1. Writing the draft (scheduled task "Theo Times daily paper", every evening at 7:37 PM KST)
 
 Write **tomorrow's** paper (date = tomorrow in Asia/Seoul).
 
