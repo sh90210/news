@@ -27,7 +27,8 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid va
 /* front page */
 .dateline{font-weight:800;color:var(--soft);font-size:16px;margin:18px 0 4px;line-height:1.4}
 .hello{font-family:Fredoka,Jua,sans-serif;font-size:clamp(26px,4.6vw,34px);margin:0 0 16px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:22px}
+.cards{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:22px}
+@media (min-width:600px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .scard{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border-radius:22px;overflow:hidden;min-height:44px;position:relative}
 .scard .band{height:120px;display:grid;place-items:center;font-size:64px}
 .scard .in{padding:14px 16px 18px}
