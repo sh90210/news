@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "id": "exoplanet-aurora",
+      "lang": "en",
+      "section": "Space",
+      "place": "Beta Pictoris b, 63 light-years away",
+      "minutes": 3,
+      "emoji": "🪐",
+      "emoji2": "🌌",
+      "title": "A faraway planet may have its own northern lights",
+      "teaser": "A giant telescope in South Africa picked up radio waves that seem to come from a planet's glowing sky.",
+      "paragraphs": [
+        "Far away in space there is a giant planet called Beta Pictoris b. It is about 63 [[light-years|light-year]] from Earth. That is so far that its light takes 63 years to reach us!",
+        "Scientists used a big radio telescope called MeerKAT, in South Africa, to listen to it. They picked up radio waves, and they could tell the waves came from the planet itself, not from the star it goes around.",
+        "Why is that exciting? Those radio waves may come from an [[aurora]], like the northern lights on Earth. It would be one of the first auroras ever found on a planet outside our solar system, called an [[exoplanet]].",
+        "The planet is about 10 times heavier than Jupiter. Its [[magnetic field]] seems to be more than 2,000 times stronger than Earth's. If the signal really comes from auroras, it should pulse about once every 8 hours as the planet spins.",
+        "The team led by Yvette Cendes still needs other scientists to check the work. One astronomer who was not part of the team called it “incredibly exciting” and said the signal is probably from an aurora."
+      ],
+      "words": {
+        "light-year": {
+          "word": "light-year",
+          "say": "LITE-yeer",
+          "ko": "광년: 빛이 1년 동안 가는 거리. 우주에서 아주 먼 거리를 잴 때 써요.",
+          "en": "How far light travels in one year. It is used to measure huge distances in space.",
+          "example": "The nearest star to the Sun is about 4 light-years away."
+        },
+        "aurora": {
+          "word": "aurora",
+          "say": "uh-ROR-uh",
+          "ko": "오로라: 하늘에 초록빛, 붉은빛으로 춤추듯 빛나는 빛",
+          "en": "Colorful glowing light in the night sky, like the northern lights.",
+          "example": "We saw a green aurora dancing over the snowy hills."
+        },
+        "exoplanet": {
+          "word": "exoplanet",
+          "say": "EK-so-plan-it",
+          "ko": "외계 행성: 태양이 아닌 다른 별 둘레를 도는 행성",
+          "en": "A planet that goes around a star other than our Sun.",
+          "example": "Scientists have found thousands of exoplanets."
+        },
+        "magnetic field": {
+          "word": "magnetic field",
+          "say": "mag-NET-ik FEELD",
+          "ko": "자기장: 자석처럼 끌어당기거나 밀어내는 힘이 미치는 곳",
+          "en": "The invisible space around a magnet where its pull can be felt.",
+          "example": "A compass needle points north because of Earth's magnetic field."
+        }
+      },
+      "idea": {
+        "id": "how-auroras-form",
+        "title": "How do auroras glow?",
+        "text": [
+          "Some planets, like Earth, act like a giant magnet. The invisible lines of this **magnetic field** reach far out into space.",
+          "Tiny bits with electric charge fly through space. The magnetic field steers them toward the planet's poles. When they crash into the air high up, the air glows. That glow is an **aurora**!",
+          "As the bits spiral along the magnetic lines, they also give off radio waves. That is how scientists can “hear” auroras on planets too far away to see. Auroras have also been seen on Jupiter, Saturn and Mars."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Put the steps of an aurora in order.",
+          "items": [
+            "Tiny charged bits fly through space.",
+            "The planet's magnetic field steers them toward the poles.",
+            "They crash into the air high above the planet.",
+            "The air glows, and we see an aurora!"
+          ],
+          "done": "You're a space detective! 🔭"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What did the MeerKAT telescope pick up from the planet?",
+          "options": [
+            "Radio waves",
+            "Music",
+            "Photos of aliens"
+          ],
+          "answer": 0,
+          "why": "It picked up radio waves that seem to come from the planet itself."
+        },
+        {
+          "q": "How heavy is Beta Pictoris b?",
+          "options": [
+            "As heavy as the Moon",
+            "As heavy as Earth",
+            "About 10 times heavier than Jupiter"
+          ],
+          "answer": 2,
+          "why": "It is a gas giant about 10 times heavier than Jupiter."
+        },
+        {
+          "q": "Where is the MeerKAT telescope?",
+          "options": [
+            "In Korea",
+            "In South Africa",
+            "On the Moon"
+          ],
+          "answer": 1,
+          "why": "MeerKAT is a radio telescope in South Africa."
+        }
+      ],
+      "think": "If you could visit a planet with auroras, what would you want to see there?",
+      "sources": [
+        {
+          "name": "Science News Explores",
+          "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow"
+        }
+      ]
+    },
+    {
+      "id": "record-exports",
+      "lang": "ko",
+      "section": "경제",
+      "place": "한국",
+      "minutes": 3,
+      "emoji": "🚢",
+      "emoji2": "💾",
+      "title": "한국이 외국에 판 물건, 한 달 만에 역대 최고!",
+      "teaser": "11월 수출이 작년의 두 배가 됐어요. 일등 공신은 반도체예요.",
+      "paragraphs": [
+        "우리나라가 11월에 외국에 판 물건의 값이 1216억 달러를 넘었어요. 한 달 [[수출]]로는 역대 가장 많아요. 작년 11월보다 약 두 배로 늘었대요.",
+        "가장 많이 팔린 것은 [[반도체]]예요. 반도체는 컴퓨터와 스마트폰 속에 들어가는 작은 두뇌 같은 부품이에요. 11월에만 약 630억 달러어치를 팔았어요. 전체 수출의 절반이 넘어요!",
+        "왜 이렇게 많이 팔렸을까요? 세계 곳곳에서 인공지능(AI)을 쓰는 사람이 늘면서, AI를 돌리는 커다란 데이터센터를 많이 짓고 있어요. 그래서 반도체와 컴퓨터를 사려는 나라가 많아졌어요.",
+        "우리나라가 외국에서 사 온 물건, 즉 [[수입]]은 약 730억 달러였어요. 판 돈이 산 돈보다 훨씬 많아서, 486억 달러의 [[흑자]]가 났어요. 다만 자동차 수출은 작년보다 조금 줄었어요."
+      ],
+      "words": {
+        "수출": {
+          "word": "수출",
+          "ko": "우리나라 물건을 다른 나라에 파는 것",
+          "en": "Export: selling things to another country.",
+          "example": "우리나라는 배와 자동차를 많이 수출해요."
+        },
+        "반도체": {
+          "word": "반도체",
+          "ko": "컴퓨터, 스마트폰 같은 기계 속에서 계산하고 기억하는 작은 부품",
+          "en": "Chip (semiconductor): a tiny part that thinks and remembers inside computers and phones.",
+          "example": "내 게임기 안에도 반도체가 들어 있어요."
+        },
+        "수입": {
+          "word": "수입",
+          "ko": "다른 나라 물건을 우리나라로 사 오는 것",
+          "en": "Import: buying things from another country.",
+          "example": "바나나는 대부분 외국에서 수입해요."
+        },
+        "흑자": {
+          "word": "흑자",
+          "ko": "쓴 돈보다 번 돈이 더 많은 것",
+          "en": "Surplus: when you earn more money than you spend.",
+          "example": "용돈을 아껴 써서 이번 달은 흑자예요."
+        }
+      },
+      "idea": {
+        "id": "exports-and-imports",
+        "title": "나라끼리 물건을 사고팔아요 (수출과 수입)",
+        "text": [
+          "어느 나라도 필요한 물건을 모두 혼자 만들 수는 없어요. 그래서 나라끼리 물건을 사고팔아요.",
+          "다른 나라에 파는 것을 **수출**, 다른 나라에서 사 오는 것을 **수입**이라고 해요. 한국은 반도체, 자동차, 배를 많이 수출하고, 석유와 바나나처럼 우리나라에 없거나 적은 것을 수입해요.",
+          "수출로 번 돈이 수입에 쓴 돈보다 많으면 **흑자**, 적으면 **적자**라고 해요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "수출일까, 수입일까?",
+          "choices": [
+            "수출 📤",
+            "수입 📥"
+          ],
+          "items": [
+            {
+              "text": "한국 회사가 만든 반도체를 미국에 팔았어요.",
+              "answer": "수출 📤"
+            },
+            {
+              "text": "필리핀에서 바나나를 사 왔어요.",
+              "answer": "수입 📥"
+            },
+            {
+              "text": "한국에서 만든 배를 다른 나라에 팔았어요.",
+              "answer": "수출 📤"
+            },
+            {
+              "text": "외국에서 석유를 사 왔어요.",
+              "answer": "수입 📥"
+            }
+          ],
+          "done": "무역 박사가 됐어요! 🌏"
+        }
+      },
+      "quiz": [
+        {
+          "q": "11월에 가장 많이 수출한 것은?",
+          "options": [
+            "자동차",
+            "반도체",
+            "화장품"
+          ],
+          "answer": 1,
+          "why": "반도체가 전체 수출의 절반이 넘었어요."
+        },
+        {
+          "q": "반도체가 많이 팔린 이유는?",
+          "options": [
+            "AI 데이터센터를 많이 지어서",
+            "반도체가 맛있어서",
+            "겨울이 추워서"
+          ],
+          "answer": 0,
+          "why": "AI를 돌리는 데이터센터에 반도체가 많이 필요해요."
+        },
+        {
+          "q": "11월 수출은 작년 11월과 비교해 어떻게 됐나요?",
+          "options": [
+            "조금 줄었어요",
+            "똑같아요",
+            "약 두 배로 늘었어요"
+          ],
+          "answer": 2,
+          "why": "작년보다 약 100% 늘어서 두 배가 됐어요."
+        }
+      ],
+      "think": "우리 집에 있는 물건 중에 외국에서 온 것은 무엇일까? 찾아볼까?",
+      "sources": [
+        {
+          "name": "이투데이 (산업통상부 발표)",
+          "url": "https://www.etoday.co.kr/news/view/2655232"
+        }
+      ]
+    },
+    {
+      "id": "gakpo-double",
+      "lang": "en",
+      "section": "Sports",
+      "place": "Liverpool, England",
+      "minutes": 3,
+      "emoji": "⚽",
+      "emoji2": "🔴",
+      "title": "Two goals from Gakpo lift Liverpool to third place",
+      "teaser": "Liverpool beat Tottenham 2-1 with a late header in the Premier League.",
+      "paragraphs": [
+        "Liverpool beat Tottenham Hotspur 2-1 on Saturday at Anfield, Liverpool's home [[stadium]]. Cody Gakpo was the star, scoring both goals.",
+        "In the 37th minute, Gakpo charged through the Spurs defense and scored. Florian Wirtz made the pass, called an [[assist]].",
+        "In the second half, James Maddison scored for Tottenham to make it 1-1, an [[equalizer]]. Then, in the 83rd minute, Gakpo won the game with a powerful header.",
+        "The win moved Liverpool up to third in the Premier League [[table]], 2 points behind Manchester City and 5 behind the leaders, Arsenal. Tottenham have now gone 16 Premier League visits to Anfield without a win, going back to 2011."
+      ],
+      "words": {
+        "stadium": {
+          "word": "stadium",
+          "say": "STAY-dee-um",
+          "ko": "경기장: 많은 사람이 앉아서 경기를 보는 큰 운동장",
+          "en": "A big place with seats around a field where people watch games.",
+          "example": "The stadium was full of fans in red scarves."
+        },
+        "assist": {
+          "word": "assist",
+          "say": "uh-SIST",
+          "ko": "도움(어시스트): 골을 넣은 선수에게 마지막 패스를 준 것",
+          "en": "The pass that helps a teammate score a goal.",
+          "example": "Minjun got an assist when the pass led to a goal."
+        },
+        "equalizer": {
+          "word": "equalizer",
+          "say": "EE-kwuh-ly-zer",
+          "ko": "동점골: 점수를 똑같이 만드는 골",
+          "en": "A goal that makes the score even.",
+          "example": "Our team scored an equalizer in the last minute."
+        },
+        "table": {
+          "word": "table",
+          "say": "TAY-bul",
+          "ko": "순위표: 리그에서 팀들의 순서를 점수대로 보여 주는 표",
+          "en": "A list that shows where each team is in a league, by points.",
+          "example": "Our team is at the top of the table!"
+        }
+      },
+      "idea": {
+        "id": "league-points",
+        "title": "How does a league table work?",
+        "text": [
+          "In a soccer league, every team plays every other team. Each game gives out **points**: a win is worth 3 points, a draw is worth 1, and a loss is worth 0.",
+          "The **table** lists the teams from the most points to the fewest. If two teams have the same points, the one with the better goal difference (goals scored minus goals let in) goes higher.",
+          "At the end of the season, the team at the top wins the league!"
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "How many points does the team get?",
+          "choices": [
+            "3 points",
+            "1 point",
+            "0 points"
+          ],
+          "items": [
+            {
+              "text": "Liverpool beat Tottenham 2-1.",
+              "answer": "3 points"
+            },
+            {
+              "text": "Tottenham lost to Liverpool 2-1.",
+              "answer": "0 points"
+            },
+            {
+              "text": "A game ends 1-1.",
+              "answer": "1 point"
+            },
+            {
+              "text": "A team wins 4-0.",
+              "answer": "3 points"
+            },
+            {
+              "text": "A game ends 0-0.",
+              "answer": "1 point"
+            }
+          ],
+          "done": "You can read a league table like a pro! 📊"
+        }
+      },
+      "quiz": [
+        {
+          "q": "How many goals did Cody Gakpo score?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "why": "Gakpo scored both of Liverpool's goals."
+        },
+        {
+          "q": "How did Gakpo score the winning goal?",
+          "options": [
+            "With a header",
+            "With a penalty",
+            "With a hand"
+          ],
+          "answer": 0,
+          "why": "Gakpo won it with a powerful header in the 83rd minute."
+        },
+        {
+          "q": "Where are Liverpool in the table after the win?",
+          "options": [
+            "First",
+            "Twelfth",
+            "Third"
+          ],
+          "answer": 2,
+          "why": "They moved up to third, behind Manchester City and Arsenal."
+        }
+      ],
+      "think": "Would you rather score with a header or a long shot? Why?",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/7118417785078576232"
+        }
+      ]
+    },
+    {
+      "id": "winter-birds-hwapo",
+      "lang": "ko",
+      "section": "자연",
+      "place": "경남 김해 화포천 습지",
+      "minutes": 3,
+      "emoji": "🦅",
+      "emoji2": "🪿",
+      "title": "겨울 손님 1만 1800마리! 김해 화포천에 철새가 왔어요",
+      "teaser": "몽골과 시베리아에서 날아온 독수리와 기러기가 겨울을 나요.",
+      "paragraphs": [
+        "경남 김해에 있는 화포천 [[습지]]에 겨울 [[철새]]들이 찾아왔어요. 철새들은 몽골과 시베리아에서 날아와 늦가을부터 이른 봄까지 이곳에서 지내요.",
+        "지난겨울 조사에서는 약 1만 1800마리가 있었어요. 큰기러기가 9500마리로 가장 많았고, 독수리 450마리, 청둥오리 316마리, 큰고니 66마리, 노랑부리저어새 27마리도 있었어요.",
+        "독수리는 날개를 펴면 2m가 넘는 큰 새예요. 나라에서 지키는 [[천연기념물]]이고, 수가 적어 보호가 필요한 [[멸종위기]] 동물이에요.",
+        "큰기러기 떼가 한꺼번에 하늘을 나는 모습은 해 뜰 무렵이나 해 지기 전에 볼 수 있대요. 독수리는 따뜻한 공기가 위로 올라가는 늦은 오전부터 오후 사이에 보기 좋아요."
+      ],
+      "words": {
+        "습지": {
+          "word": "습지",
+          "ko": "물이 얕게 고여 있거나 늘 축축한 땅. 많은 동식물이 살아요.",
+          "en": "Wetland: land that is wet or covered with shallow water.",
+          "example": "습지에는 개구리와 물새가 많이 살아요."
+        },
+        "철새": {
+          "word": "철새",
+          "ko": "계절에 따라 사는 곳을 옮겨 다니는 새",
+          "en": "Migratory bird: a bird that moves to a different place each season.",
+          "example": "제비는 봄에 우리나라에 오는 철새예요."
+        },
+        "천연기념물": {
+          "word": "천연기념물",
+          "ko": "귀하고 소중해서 나라가 법으로 정해 지키는 동물, 식물, 땅",
+          "en": "Natural monument: a rare animal, plant or place protected by law.",
+          "example": "진돗개는 우리나라의 천연기념물이에요."
+        },
+        "멸종위기": {
+          "word": "멸종위기",
+          "ko": "수가 너무 적어서 지구에서 사라질 위험이 있는 것",
+          "en": "Endangered: in danger of disappearing from the Earth.",
+          "example": "멸종위기 동물을 지키려면 사는 곳을 보호해야 해요."
+        }
+      },
+      "idea": {
+        "id": "bird-migration",
+        "title": "새들은 왜 먼 길을 날아갈까? (철새의 이동)",
+        "text": [
+          "몽골과 시베리아는 겨울이 아주 춥고, 땅과 물이 꽁꽁 얼어요. 그러면 새들이 먹이를 찾기 어려워요.",
+          "그래서 어떤 새들은 겨울이 오면 조금 더 따뜻하고 먹이가 있는 곳으로 수천 km를 날아가요. 이렇게 계절마다 사는 곳을 옮기는 것을 **이동**이라고 해요.",
+          "겨울에 우리나라에 오는 새는 **겨울 철새**, 여름에 오는 새는 **여름 철새**예요."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞을까, 아닐까?",
+          "items": [
+            {
+              "text": "철새는 계절에 따라 사는 곳을 옮겨요.",
+              "answer": true,
+              "why": "그래서 '철(계절)'에 따라 오가는 새라고 해요."
+            },
+            {
+              "text": "화포천의 겨울 철새는 몽골과 시베리아에서 왔어요.",
+              "answer": true,
+              "why": "그곳은 겨울에 너무 추워서 먹이를 찾기 어려워요."
+            },
+            {
+              "text": "화포천에서 가장 많은 새는 독수리예요.",
+              "answer": false,
+              "why": "큰기러기가 9500마리로 가장 많아요."
+            },
+            {
+              "text": "독수리는 날개를 펴면 2m가 넘어요.",
+              "answer": true,
+              "why": "어른 키보다도 커요!"
+            }
+          ],
+          "done": "새 박사가 됐어요! 🐦"
+        }
+      },
+      "quiz": [
+        {
+          "q": "화포천 습지는 어디에 있나요?",
+          "options": [
+            "강원 강릉",
+            "제주",
+            "경남 김해"
+          ],
+          "answer": 2,
+          "why": "화포천 습지는 경남 김해에 있어요."
+        },
+        {
+          "q": "지난겨울 화포천에서 가장 많이 본 새는?",
+          "options": [
+            "큰기러기",
+            "큰고니",
+            "청둥오리"
+          ],
+          "answer": 0,
+          "why": "큰기러기가 9500마리로 가장 많았어요."
+        },
+        {
+          "q": "독수리를 보기 좋은 시간은?",
+          "options": [
+            "한밤중",
+            "늦은 오전부터 오후",
+            "새벽 3시"
+          ],
+          "answer": 1,
+          "why": "따뜻한 공기가 위로 올라갈 때 독수리가 높이 날아요."
+        }
+      ],
+      "think": "네가 철새라면 겨울에 어디로 날아가고 싶어?",
+      "sources": [
+        {
+          "name": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612151440001/"
+        },
+        {
+          "name": "뉴스1",
+          "url": "https://www.news1.kr/economy/env-policy/6392562"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "aurora",
+    "say": "uh-ROR-uh",
+    "other": "오로라",
+    "meaning": "Colorful glowing light in the sky near a planet's poles, made when tiny charged bits from space crash into the air.",
+    "example": "Scientists think a faraway planet called Beta Pictoris b may have an aurora."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "Earth's magnetic field is only about half a gauss, but Beta Pictoris b's seems to be more than 1,000 gauss!"
+  }
+}
