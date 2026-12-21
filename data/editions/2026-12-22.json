@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "id": "perseverance-radio",
+      "lang": "en",
+      "section": "Space",
+      "place": "Mars",
+      "minutes": 3,
+      "emoji": "🤖",
+      "emoji2": "📡",
+      "title": "Mars rover Perseverance can talk to Earth again",
+      "teaser": "The rover's main radio stopped working, but engineers fixed it and science is back on.",
+      "paragraphs": [
+        "NASA's Perseverance [[rover]] is a robot car that drives around on Mars. It studies rocks to learn if tiny living things ever lived there long ago.",
+        "To send its pictures and science home, the rover uses a radio to talk to [[spacecraft]] that fly around Mars. Those spacecraft pass the messages on to Earth. But the rover's main radio stopped sending its normal “I'm okay” signals, so the team had to pause the science.",
+        "Engineers ran lots of tests. First they used a [[backup]] radio, and science started again on December 1. Then they tested the main radio, and on December 9 it went back to normal. The backup radio is still ready, just in case.",
+        "Now the rover is getting ready to grind a small patch on a new rock to see what it is made of. That will help the team decide whether to drill out a [[sample]].",
+        "There was also a goodbye. On December 7, an older spacecraft called Mars Odyssey stopped working after more than 25 years at Mars. The next day, Perseverance sent it a thank-you message."
+      ],
+      "words": {
+        "rover": {
+          "word": "rover",
+          "say": "ROH-ver",
+          "ko": "탐사차(로버): 다른 행성 땅 위를 돌아다니며 조사하는 로봇 자동차",
+          "en": "A robot car that drives around on another planet or moon to explore it.",
+          "example": "The rover took a picture of a red, dusty hill."
+        },
+        "spacecraft": {
+          "word": "spacecraft",
+          "say": "SPACE-kraft",
+          "ko": "우주선: 우주로 날아가는 기계. 사람이 타지 않는 것도 있어요.",
+          "en": "A machine that travels in space, with or without people inside.",
+          "example": "A spacecraft can fly around a planet for many years."
+        },
+        "backup": {
+          "word": "backup",
+          "say": "BAK-up",
+          "ko": "예비: 원래 것이 고장 날 때 대신 쓰려고 준비해 둔 것",
+          "en": "An extra one you keep ready in case the main one breaks.",
+          "example": "I always bring a backup pencil to school."
+        },
+        "sample": {
+          "word": "sample",
+          "say": "SAM-pul",
+          "ko": "시료(샘플): 조사하려고 조금 떼어 낸 작은 조각",
+          "en": "A small piece of something that you take to study.",
+          "example": "The scientist put a sample of soil in a little jar."
+        }
+      },
+      "idea": {
+        "id": "radio-relay-mars",
+        "title": "How do messages get from Mars to Earth?",
+        "text": [
+          "Mars is very, very far away. A rover's radio is small, so it is hard for it to send a strong message all the way to Earth by itself.",
+          "So the rover talks to **orbiters**, spacecraft that circle around Mars. They are like helpers in a relay race. The orbiter catches the message and sends it on to giant dish antennas on Earth.",
+          "Radio waves travel at the speed of light, but Mars is so far that a message still takes several minutes to reach us!"
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Put the message's trip in order.",
+          "items": [
+            "The rover takes a picture of a rock.",
+            "The rover sends the picture by radio to an orbiter.",
+            "The orbiter sends the picture on to Earth.",
+            "A big dish antenna on Earth catches it, and scientists see the picture!"
+          ],
+          "done": "Message delivered! 📡"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What stopped working on Perseverance?",
+          "options": [
+            "Its wheels",
+            "Its main radio",
+            "Its camera"
+          ],
+          "answer": 1,
+          "why": "Its main radio stopped sending its normal signals, so science was paused."
+        },
+        {
+          "q": "What did the team use first to start science again?",
+          "options": [
+            "A backup radio",
+            "A phone",
+            "A new rover"
+          ],
+          "answer": 0,
+          "why": "They used the backup radio, and science started again on December 1."
+        },
+        {
+          "q": "What did Perseverance send to Mars Odyssey?",
+          "options": [
+            "A rock",
+            "A birthday cake",
+            "A thank-you message"
+          ],
+          "answer": 2,
+          "why": "Odyssey stopped working after more than 25 years, and Perseverance sent it a thank-you message."
+        }
+      ],
+      "think": "If you could send one message to a robot on Mars, what would you say?",
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+        }
+      ]
+    },
+    {
+      "id": "love-thermometer",
+      "lang": "ko",
+      "section": "경제",
+      "place": "서울 광화문광장과 전국 17개 시도",
+      "minutes": 3,
+      "emoji": "🌡️",
+      "emoji2": "💝",
+      "title": "사랑의 온도탑이 올라가요! 겨울 나눔 캠페인",
+      "teaser": "모은 돈이 늘어날수록 온도가 올라가는 커다란 온도계가 광화문에 섰어요.",
+      "paragraphs": [
+        "서울 광화문광장에 아주 커다란 온도계가 세워졌어요. 이름은 '사랑의 온도탑'이에요. 어려운 이웃을 돕기 위해 사람들이 낸 [[성금]]이 많아질수록 온도가 올라가요.",
+        "이 [[캠페인]]은 사랑의열매가 12월 1일부터 내년 1월 31일까지 62일 동안 해요. 올해 [[목표]]는 4650억 원이에요. 광화문뿐 아니라 전국 17개 시도에도 온도탑이 있어요.",
+        "온도는 어떻게 올라갈까요? 목표의 1%인 46억 5000만 원이 모일 때마다 1도씩 올라가요. 그래서 목표를 다 채우면 100도가 돼요.",
+        "첫날에만 온도가 32.3도까지 올랐어요. KB, 신한, 하나, 우리 네 금융그룹이 250억 원씩, 모두 1000억 원을 [[기부]]했대요. 지난겨울에는 모두 5124억 원이 모여 역대 가장 많았어요."
+      ],
+      "words": {
+        "성금": {
+          "word": "성금",
+          "ko": "좋은 일에 쓰라고 정성껏 내는 돈",
+          "en": "Donation money: money people give to help others.",
+          "example": "우리 반은 모은 성금을 이웃 돕기에 보냈어요."
+        },
+        "캠페인": {
+          "word": "캠페인",
+          "ko": "많은 사람이 함께하도록 정해진 기간 동안 알리고 참여하게 하는 활동",
+          "en": "Campaign: an activity that asks many people to join in for a set time.",
+          "example": "학교에서 물 아껴 쓰기 캠페인을 했어요."
+        },
+        "목표": {
+          "word": "목표",
+          "ko": "이루려고 정해 놓은 것",
+          "en": "Goal: something you plan and try to reach.",
+          "example": "이번 달 내 목표는 책 다섯 권 읽기예요."
+        },
+        "기부": {
+          "word": "기부",
+          "ko": "남을 돕기 위해 돈이나 물건을 대가 없이 내놓는 것",
+          "en": "Giving (donating): giving money or things to help others, without getting anything back.",
+          "example": "작아진 옷을 깨끗이 빨아서 기부했어요."
+        }
+      },
+      "idea": {
+        "id": "what-is-a-percent",
+        "title": "100으로 나눠 보는 퍼센트(%)",
+        "text": [
+          "**퍼센트(%)**는 전체를 100개로 똑같이 나눴을 때 그중 몇 개인지를 나타내요. 50%는 100개 중 50개, 즉 절반이에요.",
+          "사랑의 온도탑은 목표를 100칸으로 나눈 온도계예요. 목표의 1%가 모이면 1도가 올라가요. 그래서 30도는 목표의 30%, 100도는 목표를 다 채웠다는 뜻이에요.",
+          "100도를 넘을 수도 있어요. 목표보다 더 많이 모이면 110도, 120도가 되기도 해요."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞을까, 아닐까?",
+          "items": [
+            {
+              "text": "50%는 절반이라는 뜻이에요.",
+              "answer": true,
+              "why": "100개 중 50개는 딱 절반이에요."
+            },
+            {
+              "text": "온도탑이 100도가 되면 목표를 다 채운 거예요.",
+              "answer": true,
+              "why": "1도가 목표의 1%라서 100도는 100%예요."
+            },
+            {
+              "text": "온도탑은 100도를 절대 넘을 수 없어요.",
+              "answer": false,
+              "why": "목표보다 더 많이 모이면 100도를 넘을 수 있어요."
+            },
+            {
+              "text": "첫날 32.3도였다면 목표의 약 3분의 1이 모인 거예요.",
+              "answer": true,
+              "why": "100의 3분의 1은 약 33이에요."
+            }
+          ],
+          "done": "퍼센트 박사가 됐어요! 💯"
+        }
+      },
+      "quiz": [
+        {
+          "q": "사랑의 온도탑은 무엇이 늘어나면 온도가 올라가나요?",
+          "options": [
+            "날씨가 더워지면",
+            "모인 성금이 많아지면",
+            "사람들이 박수를 치면"
+          ],
+          "answer": 1,
+          "why": "이웃을 돕는 성금이 많이 모일수록 온도가 올라가요."
+        },
+        {
+          "q": "온도탑이 100도가 되면 무슨 뜻일까요?",
+          "options": [
+            "목표 금액을 다 모았어요",
+            "광장이 아주 더워요",
+            "캠페인이 시작됐어요"
+          ],
+          "answer": 0,
+          "why": "1도가 목표의 1%라서, 100도는 목표를 다 채웠다는 뜻이에요."
+        },
+        {
+          "q": "캠페인 첫날 온도는 몇 도였나요?",
+          "options": [
+            "100도",
+            "5도",
+            "32.3도"
+          ],
+          "answer": 2,
+          "why": "기업들의 큰 기부로 첫날 32.3도까지 올랐어요."
+        }
+      ],
+      "think": "네가 이웃을 돕는다면, 돈 말고 무엇을 나눌 수 있을까?",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://mt.co.kr/policy/2026/11/24/2026112411262460977"
+        },
+        {
+          "name": "시사투데이",
+          "url": "https://sisatoday.co.kr/article/1065590804815407"
+        }
+      ]
+    },
+    {
+      "id": "shifty-bell-frog",
+      "lang": "en",
+      "section": "Nature",
+      "place": "Australia",
+      "minutes": 3,
+      "emoji": "🐸",
+      "emoji2": "💙",
+      "title": "This frog hides a secret flash of blue",
+      "teaser": "An endangered Australian frog has shiny skin that changes color as you look at it from different sides.",
+      "paragraphs": [
+        "The green and golden bell frog lives in Australia. It is [[endangered]], which means not many are left. Scientists have now found a surprise hidden on its legs.",
+        "On the inside of its back legs there is a patch of skin. From one side it looks blue, and from another side it looks green! This kind of shiny, changing color is called [[iridescence]].",
+        "The blue is usually hidden. It only shows when the frog moves or jumps. Scientists think the sudden flash of blue may surprise a [[predator]], giving the frog time to escape.",
+        "Dr. John Gould from the University of Newcastle led the study. The team found that the color comes from tiny shiny plates lined up neatly inside special skin cells. These plates bounce light back like little mirrors.",
+        "Iridescence is very rare in frogs and their relatives. This is the first time it has been recorded in this kind of frog."
+      ],
+      "words": {
+        "endangered": {
+          "word": "endangered",
+          "say": "en-DAYN-jerd",
+          "ko": "멸종위기: 수가 너무 적어 사라질 위험이 있는",
+          "en": "In danger of disappearing from the Earth because so few are left.",
+          "example": "Tigers are endangered, so people work hard to protect them."
+        },
+        "iridescence": {
+          "word": "iridescence",
+          "say": "ir-ih-DESS-ence",
+          "ko": "무지갯빛(이리데선스): 보는 방향에 따라 색이 바뀌어 보이는 반짝이는 빛깔",
+          "en": "Shiny color that changes when you look at it from different sides.",
+          "example": "The soap bubble shimmered with iridescence."
+        },
+        "predator": {
+          "word": "predator",
+          "say": "PRED-uh-ter",
+          "ko": "포식자: 다른 동물을 잡아먹는 동물",
+          "en": "An animal that hunts and eats other animals.",
+          "example": "An owl is a predator that hunts mice at night."
+        }
+      },
+      "idea": {
+        "id": "iridescence-colors",
+        "title": "Why do some colors shimmer?",
+        "text": [
+          "Most colors come from **pigments**, like the paint in your crayons. A red crayon looks red from every side.",
+          "Some colors are made in a different way. Tiny, thin layers bounce light back, and the color you see depends on the angle you look from. This is called **iridescence**.",
+          "You can see it in soap bubbles, the back of a CD, peacock feathers, some beetles, and now this bell frog!"
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Iridescent colors can change when you look from a different side.",
+              "answer": true,
+              "why": "The color depends on the angle you look from."
+            },
+            {
+              "text": "Soap bubbles can be iridescent.",
+              "answer": true,
+              "why": "Their thin skin bounces light in rainbow colors."
+            },
+            {
+              "text": "The bell frog's blue patch is always easy to see.",
+              "answer": false,
+              "why": "It is usually hidden and flashes when the frog moves or jumps."
+            },
+            {
+              "text": "A red crayon is iridescent.",
+              "answer": false,
+              "why": "Crayon color comes from pigment, so it looks the same from every side."
+            }
+          ],
+          "done": "You've got a sparkling brain! ✨"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Where does the green and golden bell frog live?",
+          "options": [
+            "Korea",
+            "Canada",
+            "Australia"
+          ],
+          "answer": 2,
+          "why": "It is an Australian frog."
+        },
+        {
+          "q": "When does the blue patch show?",
+          "options": [
+            "When the frog moves or jumps",
+            "Only at night",
+            "When it rains"
+          ],
+          "answer": 0,
+          "why": "The blue is usually hidden and shows when the frog moves or jumps."
+        },
+        {
+          "q": "Why might the flash of blue help the frog?",
+          "options": [
+            "It keeps the frog warm",
+            "It may surprise a predator",
+            "It helps the frog swim"
+          ],
+          "answer": 1,
+          "why": "Scientists think the sudden flash may surprise a predator so the frog can escape."
+        }
+      ],
+      "think": "If you had a secret color that flashed when you jumped, what color would you pick?",
+      "sources": [
+        {
+          "name": "ScienceDaily (University of Newcastle)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+        }
+      ]
+    },
+    {
+      "id": "skeleton-jung-seunggi",
+      "lang": "ko",
+      "section": "스포츠",
+      "place": "이탈리아 코르티나담페초",
+      "minutes": 3,
+      "emoji": "🛷",
+      "emoji2": "🥇",
+      "title": "스켈레톤 정승기, 월드컵에서 두 번 연속 우승!",
+      "teaser": "0.01초 차이로 금메달! 얼음 위를 엎드려 달리는 정승기 선수가 돌아왔어요.",
+      "paragraphs": [
+        "[[스켈레톤]]은 작은 썰매에 배를 대고 엎드린 채, 머리부터 얼음길을 미끄러져 내려가는 경기예요. 우리나라 대표 선수 정승기(27세, 강원도청)가 월드컵 대회에서 두 번 연속 우승했어요.",
+        "먼저 12월 11일(한국 시간) 오스트리아 인스브루크에서 열린 3차 대회에서 이탈리아의 아메데오 바니스 선수와 함께 공동 1위를 했어요. 약 3년 만의 월드컵 우승이었어요.",
+        "이어서 12월 19일 이탈리아 코르티나담페초에서 열린 4차 대회에서도 우승했어요. 1차 시기에는 5위였지만, 2차 시기에 가장 빠른 [[기록]]을 냈어요. 2위 바니스 선수와 겨우 0.01초 차이였어요!",
+        "코르티나는 올해 2월 동계올림픽이 열린 곳이에요. 정승기 선수는 그때 10위였는데, 약 10개월 만에 같은 [[트랙]]에서 1등을 했어요. 정승기 선수는 21일 귀국했고, 지금 시즌 순위는 3위예요. 다음 대회는 1월 독일에서 열려요."
+      ],
+      "words": {
+        "스켈레톤": {
+          "word": "스켈레톤",
+          "ko": "작은 썰매에 엎드려 머리부터 얼음길을 내려가는 겨울 스포츠",
+          "en": "Skeleton: a winter sport where you slide head-first down an ice track lying on a small sled.",
+          "example": "스켈레톤 선수는 엄청 빠르게 얼음길을 내려가요."
+        },
+        "기록": {
+          "word": "기록",
+          "ko": "경기에서 걸린 시간이나 얻은 점수를 적어 놓은 것",
+          "en": "Record (time): the time or score someone gets in a race or game.",
+          "example": "오늘 달리기 기록이 어제보다 좋아졌어요."
+        },
+        "트랙": {
+          "word": "트랙",
+          "ko": "경주를 하려고 만든 길",
+          "en": "Track: a path or course made for racing.",
+          "example": "썰매 트랙은 꼬불꼬불한 얼음길이에요."
+        }
+      },
+      "idea": {
+        "id": "gravity-and-friction",
+        "title": "썰매는 왜 그렇게 빠를까? (중력과 마찰)",
+        "text": [
+          "썰매를 아래로 끌어당기는 힘은 **중력**이에요. 비탈길에서는 중력 때문에 썰매가 저절로 내려가요.",
+          "움직임을 방해하는 힘은 **마찰**이에요. 얼음은 아주 미끄러워서 마찰이 작아요. 그래서 썰매가 빨리 달릴 수 있어요.",
+          "공기도 움직임을 방해해요. 스켈레톤 선수가 납작하게 엎드리는 것은 공기의 방해를 줄이기 위해서예요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "더 빠를까, 더 느릴까?",
+          "choices": [
+            "더 빨라요 🚀",
+            "더 느려요 🐢"
+          ],
+          "items": [
+            {
+              "text": "매끈한 얼음 위에서 썰매를 타요.",
+              "answer": "더 빨라요 🚀"
+            },
+            {
+              "text": "모래 위에서 썰매를 타요.",
+              "answer": "더 느려요 🐢"
+            },
+            {
+              "text": "몸을 납작하게 엎드려요.",
+              "answer": "더 빨라요 🚀"
+            },
+            {
+              "text": "썰매 위에 똑바로 앉아 팔을 벌려요.",
+              "answer": "더 느려요 🐢"
+            }
+          ],
+          "done": "과학 썰매왕이 됐어요! 🛷"
+        }
+      },
+      "quiz": [
+        {
+          "q": "스켈레톤은 어떤 자세로 내려가나요?",
+          "options": [
+            "엎드려서 머리부터",
+            "서서 스키를 타고",
+            "앉아서 발부터"
+          ],
+          "answer": 0,
+          "why": "작은 썰매에 엎드려 머리부터 내려가요."
+        },
+        {
+          "q": "4차 대회에서 2위 선수와 시간 차이는?",
+          "options": [
+            "10초",
+            "0.01초",
+            "1분"
+          ],
+          "answer": 1,
+          "why": "겨우 0.01초 차이로 이겼어요."
+        },
+        {
+          "q": "정승기 선수가 올림픽에서 10위를 했던 곳은?",
+          "options": [
+            "서울",
+            "독일",
+            "코르티나"
+          ],
+          "answer": 2,
+          "why": "2월 동계올림픽이 열린 코르티나에서 이번에 우승했어요."
+        }
+      ],
+      "think": "0.01초는 눈 깜빡하는 것보다 짧아요. 0.01초 동안 너는 무엇을 할 수 있을까?",
+      "sources": [
+        {
+          "name": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261221000976"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20260214_0003515967"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "기부",
+    "other": "donation",
+    "meaning": "남을 돕기 위해 돈이나 물건을 대가 없이 내놓는 것. Giving money or things to help others, without getting anything back.",
+    "example": "사람들이 기부한 성금이 모일수록 사랑의 온도탑 온도가 올라가요."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "The Mars Odyssey spacecraft worked around Mars for more than 25 years before it stopped this month!"
+  }
+}
