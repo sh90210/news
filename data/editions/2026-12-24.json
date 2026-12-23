@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "id": "boxing-day-returns",
+      "lang": "en",
+      "section": "Sports",
+      "place": "England",
+      "minutes": 3,
+      "emoji": "⚽",
+      "emoji2": "🎁",
+      "title": "Boxing Day soccer is back with seven big games!",
+      "teaser": "Last year there was only one Premier League game on December 26. This year there are seven.",
+      "paragraphs": [
+        "In England, the day after Christmas is called Boxing Day. For a very long time, it has been a big day for soccer. Families go to games together, and fans love this [[tradition]].",
+        "Last year, something strange happened. Only one Premier League game was played on Boxing Day: Manchester United beat Newcastle 1-0. That was the fewest Boxing Day games ever in the league. Many fans were sad and upset.",
+        "Why so few? The soccer calendar had become very busy, with more European games and changes to another competition called the FA Cup. There just wasn't room.",
+        "This year, Boxing Day is back to normal. Seven games are planned for Saturday, December 26. Liverpool play Hull City, and Newcastle play Manchester City in the last game of the day. Three more games, including Crystal Palace against Arsenal, come on December 27.",
+        "The [[holiday]] weeks are hard work for players. Between December 26 and January 7, every club plays four games in 13 days or less. That's why teams must plan for [[rest]] and swap players in and out."
+      ],
+      "idea": {
+        "id": "rest-and-recovery",
+        "title": "Why do athletes need rest?",
+        "text": [
+          "When you run hard, your muscles get tiny bits of wear and tear. **Rest** gives your body time to fix them, so your muscles come back stronger.",
+          "Sleep, water and good food all help your body **recover**. Without enough rest, players get tired, slow and more likely to get hurt.",
+          "That's why coaches change their team when games are close together, and why rest days matter for you too!"
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Muscles fix themselves while you rest.",
+              "answer": true,
+              "why": "Rest gives your body time to repair tiny bits of wear and tear."
+            },
+            {
+              "text": "Playing every day with no rest makes players faster.",
+              "answer": false,
+              "why": "Too little rest makes players tired and more likely to get hurt."
+            },
+            {
+              "text": "Sleep helps your body recover.",
+              "answer": true,
+              "why": "Your body does a lot of fixing while you sleep."
+            },
+            {
+              "text": "Drinking water has nothing to do with recovery.",
+              "answer": false,
+              "why": "Water helps your muscles and whole body work well."
+            }
+          ],
+          "done": "Nice work, coach! 🏃"
+        }
+      },
+      "quiz": [
+        {
+          "q": "How many Premier League games were played on Boxing Day last year?",
+          "options": [
+            "Seven",
+            "One",
+            "Ten"
+          ],
+          "answer": 1,
+          "why": "Only one game, Manchester United against Newcastle, was played."
+        },
+        {
+          "q": "How many games are planned for Boxing Day this year?",
+          "options": [
+            "Seven",
+            "Two",
+            "Twenty"
+          ],
+          "answer": 0,
+          "why": "Seven games are planned for Saturday, December 26."
+        },
+        {
+          "q": "Who plays Newcastle in the last Boxing Day game?",
+          "options": [
+            "Arsenal",
+            "Liverpool",
+            "Manchester City"
+          ],
+          "answer": 2,
+          "why": "Newcastle play Manchester City in the evening game."
+        }
+      ],
+      "think": "If your family had a holiday tradition about sports, what would it be?",
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+        },
+        {
+          "name": "Heavy",
+          "url": "https://heavy.com/sports/soccer/premier-league-boxing-day-2026/"
+        }
+      ],
+      "words": {
+        "tradition": {
+          "word": "tradition",
+          "say": "truh-DISH-un",
+          "ko": "전통: 오래전부터 이어져 내려오는 습관이나 행사",
+          "en": "Something people have done in the same way for a long time.",
+          "example": "Eating tteokguk on New Year's Day is a tradition in Korea."
+        },
+        "holiday": {
+          "word": "holiday",
+          "say": "HOL-ih-day",
+          "ko": "휴일, 명절: 일이나 학교를 쉬고 특별히 보내는 날",
+          "en": "A special day or time when people don't go to work or school.",
+          "example": "Christmas is my favorite holiday because of the snow."
+        },
+        "rest": {
+          "word": "rest",
+          "say": "REST",
+          "ko": "휴식: 몸과 마음이 쉬는 것",
+          "en": "Time when you stop and relax so your body feels better.",
+          "example": "After the long hike, we sat down for a rest."
+        }
+      }
+    },
+    {
+      "id": "christmas-cake-prices",
+      "lang": "ko",
+      "section": "경제",
+      "place": "서울과 제주의 호텔",
+      "minutes": 3,
+      "emoji": "🎂",
+      "emoji2": "💰",
+      "title": "크리스마스 케이크, 1만 원부터 60만 원까지!",
+      "teaser": "같은 크리스마스 케이크인데 값이 60배나 차이가 나요. 왜 그럴까요?",
+      "paragraphs": [
+        "크리스마스가 되면 케이크를 사는 집이 많아요. 그런데 올해 호텔 케이크의 값은 1만 원짜리부터 60만 원짜리까지 아주 다양해요.",
+        "가장 비싼 케이크는 서울신라호텔의 60만 원짜리예요. 귀하고 비싼 [[재료]]인 트러플 버섯을 쓰고, 요리사 3명이 만들어요. 하루에 3개까지만 만들어서 원하는 날의 예약이 벌써 끝났대요.",
+        "다른 호텔도 비싼 케이크를 내놨어요. 워커힐 호텔은 진짜 금 0.5g으로 만든 장식을 올린 55만 원짜리 케이크를, 롯데호텔은 50개만 파는 50만 원짜리 케이크를 만들었어요.",
+        "호텔 케이크의 가장 비싼 값은 해마다 올랐어요. 2023년에는 30만 원이었는데, 해마다 10만 원씩 올라 4년 만에 두 배인 60만 원이 됐어요.",
+        "하지만 싼 케이크도 있어요. 제주의 한 호텔은 크기를 작게 줄인 1만 원짜리 미니 케이크를 내놨어요. 대형마트와 편의점에서는 1만~2만 원대 케이크를 많이 팔아요. 사람마다 [[형편]]에 맞게 고를 수 있도록 [[가격]]이 다양한 거예요."
+      ],
+      "idea": {
+        "id": "scarcity",
+        "title": "귀하면 왜 비쌀까? (희소성)",
+        "text": [
+          "갖고 싶은 사람은 많은데 물건이 조금밖에 없으면 그 물건은 **귀해요**. 이것을 **희소성**이라고 해요.",
+          "귀한 물건은 보통 값이 비싸요. 구하기 어려운 재료, 시간이 오래 걸리는 솜씨, 몇 개만 파는 한정판은 모두 값을 올려요.",
+          "반대로 재료를 덜 쓰거나 크기를 줄이고 많이 만들면 값이 내려가요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "케이크 값을 올릴까요, 내릴까요?",
+          "choices": [
+            "값이 올라가요",
+            "값이 내려가요"
+          ],
+          "items": [
+            {
+              "text": "구하기 어려운 비싼 재료를 써요",
+              "answer": "값이 올라가요"
+            },
+            {
+              "text": "하루에 3개만 만들어요",
+              "answer": "값이 올라가요"
+            },
+            {
+              "text": "케이크 크기를 작게 줄여요",
+              "answer": "값이 내려가요"
+            },
+            {
+              "text": "진짜 금으로 장식해요",
+              "answer": "값이 올라가요"
+            },
+            {
+              "text": "공장에서 한꺼번에 많이 만들어요",
+              "answer": "값이 내려가요"
+            }
+          ],
+          "done": "훌륭해요, 꼬마 경제학자! 🎂"
+        }
+      },
+      "quiz": [
+        {
+          "q": "올해 가장 비싼 호텔 크리스마스 케이크는 얼마인가요?",
+          "options": [
+            "6만 원",
+            "60만 원",
+            "600만 원"
+          ],
+          "answer": 1,
+          "why": "서울신라호텔의 케이크가 60만 원이에요."
+        },
+        {
+          "q": "2023년 가장 비싼 호텔 케이크 값은 얼마였나요?",
+          "options": [
+            "30만 원",
+            "10만 원",
+            "60만 원"
+          ],
+          "answer": 0,
+          "why": "2023년 30만 원에서 4년 만에 두 배가 됐어요."
+        },
+        {
+          "q": "제주의 한 호텔은 어떻게 1만 원짜리 케이크를 만들었나요?",
+          "options": [
+            "금 장식을 올려서",
+            "하루에 3개만 만들어서",
+            "크기를 작게 줄여서"
+          ],
+          "answer": 2,
+          "why": "크기를 줄여서 값을 낮췄어요."
+        }
+      ],
+      "think": "네가 크리스마스 케이크를 만든다면 어떤 재료를 넣고, 얼마에 팔고 싶어?",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026121614172318854"
+        }
+      ],
+      "words": {
+        "재료": {
+          "word": "재료",
+          "ko": "무엇을 만드는 데 쓰는 것",
+          "en": "Ingredients or materials: the things you use to make something.",
+          "example": "쿠키를 만들 재료로 밀가루와 버터를 샀어요."
+        },
+        "형편": {
+          "word": "형편",
+          "ko": "돈이나 사정이 어떤지 하는 상황",
+          "en": "Situation: how much money or what kind of situation someone has.",
+          "example": "우리 집 형편에 맞게 작은 트리를 샀어요."
+        },
+        "가격": {
+          "word": "가격",
+          "ko": "물건을 사고팔 때 정해진 돈의 양",
+          "en": "Price: how much money something costs.",
+          "example": "이 장난감의 가격은 5천 원이에요."
+        }
+      }
+    },
+    {
+      "id": "water-bears-mars",
+      "lang": "en",
+      "section": "Science",
+      "place": "Pennsylvania, USA",
+      "minutes": 3,
+      "emoji": "🐻",
+      "emoji2": "🔴",
+      "title": "Tiny 'water bears' could survive on Mars for 1,000 years",
+      "teaser": "Scientists tested nearly 6,000 tardigrades in fake Mars soil and air.",
+      "paragraphs": [
+        "Tardigrades are tiny animals. You need a microscope to see them well. People call them \"water bears\" because they look a bit like chubby bears with eight legs. They are some of the toughest animals on Earth.",
+        "When a tardigrade dries out, it curls up into a ball and goes [[dormant]], a bit like a very deep sleep. Scientists at Penn State Altoona wanted to know: could a dried-out water bear survive on Mars?",
+        "They put nearly 6,000 dried tardigrades in fake Mars soil. For 28 days, some got Mars-like air, which is mostly carbon dioxide. Others got strong [[ultraviolet]] light, like the sunlight that hits Mars. Then the team added water to wake them up.",
+        "The Mars air didn't hurt them at all. But the UV light and the Mars soil did. More of them lived when the soil had been washed with water first, so the soil may hold something harmful.",
+        "The scientists think dormant water bears hidden from UV light could last more than 1,000 years on Mars. Studying them helps scientists guess how other living things, even people, might [[survive]] on other planets."
+      ],
+      "idea": {
+        "id": "how-scientists-test",
+        "title": "How scientists run a test",
+        "text": [
+          "Scientists answer questions with **experiments**. They change one thing at a time and watch what happens.",
+          "They also keep a **control**: a group that gets normal conditions. In this test, one group of tardigrades stayed in Earth soil and Earth air, so the team could compare.",
+          "At the end, they count and compare, then share what they found."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Put the water bear test in order.",
+          "items": [
+            "Ask a question: can water bears survive on Mars?",
+            "Dry out nearly 6,000 tardigrades.",
+            "Put them in fake Mars soil, Mars air or UV light for 28 days.",
+            "Add water to wake them up.",
+            "Count how many are moving and compare the groups."
+          ],
+          "done": "Great experiment, scientist! 🔬"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What do people call tardigrades?",
+          "options": [
+            "Water bears",
+            "Sand cats",
+            "Space bugs"
+          ],
+          "answer": 0,
+          "why": "They look a bit like tiny chubby bears."
+        },
+        {
+          "q": "Which thing did NOT hurt the tardigrades?",
+          "options": [
+            "Strong UV light",
+            "The Mars soil",
+            "The Mars-like air"
+          ],
+          "answer": 2,
+          "why": "The scientists saw no drop in survival from the Mars-like air."
+        },
+        {
+          "q": "How long did the test last?",
+          "options": [
+            "1,000 years",
+            "28 days",
+            "One hour"
+          ],
+          "answer": 1,
+          "why": "The tardigrades were tested for 28 days."
+        }
+      ],
+      "think": "If you could send one tiny Earth animal to Mars, which one would you pick, and why?",
+      "sources": [
+        {
+          "name": "ScienceDaily (Penn State)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+        }
+      ],
+      "words": {
+        "dormant": {
+          "word": "dormant",
+          "say": "DOR-munt",
+          "ko": "휴면: 살아 있지만 거의 움직이지 않고 잠자듯 쉬는 상태",
+          "en": "Alive, but resting so deeply that it hardly does anything.",
+          "example": "The seeds stay dormant in winter and grow in spring."
+        },
+        "ultraviolet": {
+          "word": "ultraviolet",
+          "say": "ul-truh-VY-uh-lit",
+          "ko": "자외선: 햇빛 속에 있는 눈에 보이지 않는 강한 빛",
+          "en": "A kind of light from the Sun that you can't see. Too much can burn your skin.",
+          "example": "Sunscreen protects your skin from ultraviolet light."
+        },
+        "survive": {
+          "word": "survive",
+          "say": "ser-VYVE",
+          "ko": "살아남다: 어려운 일을 겪고도 계속 살아 있다",
+          "en": "To stay alive through something hard or dangerous.",
+          "example": "Penguins can survive in very cold places."
+        }
+      }
+    },
+    {
+      "id": "white-christmas",
+      "lang": "ko",
+      "section": "날씨",
+      "place": "서울과 서해안",
+      "minutes": 3,
+      "emoji": "❄️",
+      "emoji2": "🎄",
+      "title": "올해는 화이트 크리스마스가 될까요?",
+      "teaser": "성탄절 무렵 눈이 올 수도 있어요. 그 뒤에는 올겨울 가장 센 추위가 와요.",
+      "paragraphs": [
+        "크리스마스에 눈이 오면 '화이트 크리스마스'라고 해요. 올해는 화이트 크리스마스가 될 수 있을까요? 기상 전문 기자가 날씨를 알아봤어요.",
+        "크리스마스 무렵 북쪽에서 차가운 공기가 내려오면 서해 바다 위에서 눈구름이 생길 수 있어요. 그래서 몇몇 곳에는 눈이 올 수도 있대요. 하지만 서울에 눈이 쌓일지는 아직 잘 몰라요.",
+        "왜 확실하지 않을까요? 한국, 유럽, 미국의 날씨 [[예보]] 컴퓨터가 찬 공기가 온다는 것은 비슷하게 봤지만, 눈이 내릴 곳은 서로 다르게 봤기 때문이에요.",
+        "크리스마스 이브까지는 비교적 포근해요. 하지만 성탄절부터 찬 공기가 내려와 올겨울 가장 센 [[한파]]가 올 거래요. 서울은 26일 토요일 아침에 영하 8도, 27일 일요일 아침에는 영하 10도까지 내려간다는 예보예요.",
+        "얼마 전 서울에는 눈발이 날렸어요. 지난달 8일 [[첫눈]]이 온 뒤 한 달 반 만이었어요. 밖에 나갈 때는 장갑과 모자를 꼭 챙기세요!"
+      ],
+      "idea": {
+        "id": "snow-or-rain",
+        "title": "눈이 될까, 비가 될까?",
+        "text": [
+          "겨울 구름 속은 아주 추워서 작은 **얼음 알갱이**가 생겨요. 얼음 알갱이가 자라 무거워지면 아래로 떨어져요.",
+          "떨어지는 길의 공기가 충분히 차가우면 녹지 않고 **눈**으로 내려요. 땅 가까이 공기가 따뜻하면 녹아서 **비**가 돼요.",
+          "그래서 같은 구름에서도 어떤 곳에는 눈이, 어떤 곳에는 비가 올 수 있어요."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞으면 O, 틀리면 X!",
+          "items": [
+            {
+              "text": "눈은 구름 속 얼음 알갱이에서 시작돼요.",
+              "answer": true,
+              "why": "차가운 구름 속에서 얼음 알갱이가 자라요."
+            },
+            {
+              "text": "땅 가까이 공기가 따뜻해도 눈은 절대 녹지 않아요.",
+              "answer": false,
+              "why": "따뜻한 공기를 지나면 눈이 녹아 비가 돼요."
+            },
+            {
+              "text": "같은 구름에서 눈과 비가 함께 내릴 수 있어요.",
+              "answer": true,
+              "why": "곳마다 땅 근처 기온이 달라서 그래요."
+            },
+            {
+              "text": "날씨 예보 컴퓨터는 언제나 똑같이 맞혀요.",
+              "answer": false,
+              "why": "나라마다 예보 컴퓨터가 다르게 볼 때도 있어요."
+            }
+          ],
+          "done": "멋져요, 꼬마 기상캐스터! ☃️"
+        }
+      },
+      "quiz": [
+        {
+          "q": "크리스마스에 눈이 오는 것을 무엇이라고 하나요?",
+          "options": [
+            "레드 크리스마스",
+            "블루 크리스마스",
+            "화이트 크리스마스"
+          ],
+          "answer": 2,
+          "why": "하얀 눈이 와서 '화이트 크리스마스'라고 해요."
+        },
+        {
+          "q": "서울에 눈이 쌓일지 왜 아직 모를까요?",
+          "options": [
+            "예보 컴퓨터들이 눈 올 곳을 다르게 봐서",
+            "올해는 겨울이 없어서",
+            "눈구름이 바다에서만 살아서"
+          ],
+          "answer": 0,
+          "why": "한국, 유럽, 미국 예보 컴퓨터가 눈이 내릴 곳을 서로 다르게 봤어요."
+        },
+        {
+          "q": "27일 일요일 아침 서울은 몇 도까지 내려간다고 했나요?",
+          "options": [
+            "영상 10도",
+            "영하 10도",
+            "영하 1도"
+          ],
+          "answer": 1,
+          "why": "올겨울 가장 센 추위로 영하 10도까지 내려간다는 예보예요."
+        }
+      ],
+      "think": "크리스마스에 눈이 많이 온다면 가족과 무엇을 하고 싶어?",
+      "sources": [
+        {
+          "name": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0108_202612211352489240"
+        }
+      ],
+      "words": {
+        "예보": {
+          "word": "예보",
+          "ko": "앞으로의 날씨가 어떨지 미리 알려 주는 것",
+          "en": "Forecast: telling people ahead of time what the weather will be like.",
+          "example": "내일 비가 온다는 예보를 보고 우산을 챙겼어요."
+        },
+        "한파": {
+          "word": "한파",
+          "ko": "갑자기 기온이 크게 내려가는 아주 심한 추위",
+          "en": "Cold wave: a time when it suddenly gets very, very cold.",
+          "example": "한파 때문에 수도관이 얼지 않게 조심했어요."
+        },
+        "첫눈": {
+          "word": "첫눈",
+          "ko": "그해 겨울에 처음 내리는 눈",
+          "en": "First snow: the first snow of the winter.",
+          "example": "첫눈이 오는 날 친구와 눈사람을 만들었어요."
+        }
+      }
+    }
+  ],
+  "word": {
+    "word": "tradition",
+    "say": "truh-DISH-un",
+    "other": "전통",
+    "meaning": "Something people have done in the same way for a long time, like Boxing Day soccer in England.",
+    "example": "Watching soccer on Boxing Day is a tradition for many families in England."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "Top English soccer teams have not played on Christmas Day since the early 1960s!"
+  }
+}
