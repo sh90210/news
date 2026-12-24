@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-25",
+  "stories": [
+    {
+      "id": "peat-reefs",
+      "lang": "en",
+      "section": "Nature",
+      "place": "Mozambique, Africa",
+      "minutes": 3,
+      "emoji": "🌳",
+      "emoji2": "🐠",
+      "title": "Old forests under the sea have turned into homes for fish",
+      "teaser": "Thousands of years ago these were coastal forests. Now sea creatures live on them.",
+      "paragraphs": [
+        "Long ago, forests grew along the coast of Mozambique, a country in southeast Africa. Today, the place where they stood is under the sea! Scientists found that what is left of those old forests has become a busy home for sea animals.",
+        "When plants die in wet ground, they don't rot away fully. They pile up into a soft, dark, spongy soil called [[peat]]. Over thousands of years, the sea slowly rose and covered the coast, and the peat ended up under the water.",
+        "Waves later washed away the sand on top. Now the peat sits like flat platforms, only 2 to 4 meters under the water. Tests show the peat is about 300 to 5,000 years old.",
+        "Seagrass and seaweed grow on the peat. Lobsters, oysters and young fish hide in its cracks. Each of the three peat reefs the team studied had 26 to 36 kinds of small fish. Sharks, rays and turtles visit too.",
+        "These underwater peat reefs have become a [[habitat]] full of life. Peat can also hold lots of [[carbon]]. Scientists don't yet know how much carbon these reefs hold, and they want to find out."
+      ],
+      "idea": {
+        "id": "what-is-a-habitat",
+        "title": "What is a habitat?",
+        "text": [
+          "A **habitat** is the place where an animal or plant lives and finds what it needs: food, water, shelter and space.",
+          "Habitats can change. When the sea rises, land can become sea floor, and new animals can move in, like the fish on the old forest peat.",
+          "Forests, deserts, coral reefs and even a pond in a park are all habitats."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "Where does each one live?",
+          "choices": [
+            "Land habitat",
+            "Sea habitat"
+          ],
+          "items": [
+            {
+              "text": "Spiny lobster",
+              "answer": "Sea habitat"
+            },
+            {
+              "text": "Squirrel",
+              "answer": "Land habitat"
+            },
+            {
+              "text": "Seagrass",
+              "answer": "Sea habitat"
+            },
+            {
+              "text": "Camel",
+              "answer": "Land habitat"
+            },
+            {
+              "text": "Oyster",
+              "answer": "Sea habitat"
+            }
+          ],
+          "done": "Nice sorting, explorer! 🌍"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What was there long ago, before the sea covered it?",
+          "options": [
+            "A desert",
+            "Coastal forests",
+            "A city"
+          ],
+          "answer": 1,
+          "why": "Forests grew along the coast before the sea rose."
+        },
+        {
+          "q": "How deep under the water are the peat reefs?",
+          "options": [
+            "2 to 4 meters",
+            "200 to 400 meters",
+            "2 to 4 kilometers"
+          ],
+          "answer": 0,
+          "why": "They are in shallow water, only 2 to 4 meters deep."
+        },
+        {
+          "q": "Which of these lives on the peat reefs?",
+          "options": [
+            "Penguins",
+            "Polar bears",
+            "Lobsters"
+          ],
+          "answer": 2,
+          "why": "Lobsters, oysters and young fish hide in the cracks."
+        }
+      ],
+      "think": "If your town were covered by the sea one day, which sea animals do you think would move in?",
+      "sources": [
+        {
+          "name": "ScienceDaily (Bazaruto Center for Scientific Studies)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+        }
+      ],
+      "words": {
+        "peat": {
+          "word": "peat",
+          "say": "PEET",
+          "ko": "이탄: 죽은 식물이 젖은 땅에 쌓여 만들어진 검고 푹신한 흙",
+          "en": "Soft, dark soil made from dead plants that piled up in wet ground.",
+          "example": "In some places, people dig up peat and dry it out."
+        },
+        "habitat": {
+          "word": "habitat",
+          "say": "HAB-ih-tat",
+          "ko": "서식지: 동물이나 식물이 살아가는 곳",
+          "en": "The home where an animal or plant lives and finds food and shelter.",
+          "example": "A pond is a good habitat for frogs."
+        },
+        "carbon": {
+          "word": "carbon",
+          "say": "KAR-bun",
+          "ko": "탄소: 생물의 몸과 석탄, 공기 속 이산화탄소를 이루는 기본 물질",
+          "en": "A basic material found in all living things, coal and the air.",
+          "example": "Trees take in carbon from the air as they grow."
+        }
+      }
+    },
+    {
+      "id": "minimum-wage-2027",
+      "lang": "ko",
+      "section": "경제",
+      "place": "대한민국",
+      "minutes": 3,
+      "emoji": "💰",
+      "emoji2": "⏰",
+      "title": "새해부터 한 시간 일하면 최소 1만 700원!",
+      "teaser": "1월 1일부터 최저임금이 380원 올라요.",
+      "paragraphs": [
+        "어른들은 일을 하고 그 대가로 돈을 받아요. 이렇게 일한 대가로 받는 돈을 [[임금]]이라고 해요.",
+        "우리나라에는 일한 사람에게 적어도 이만큼은 꼭 줘야 한다는 약속이 있어요. 바로 [[최저임금]]이에요. 2027년 1월 1일부터 최저임금은 한 시간에 1만 700원이 돼요.",
+        "올해 최저임금은 1만 320원이었어요. 380원이 올랐으니, 올해보다 3.7% 오른 거예요. 일주일에 40시간씩 한 달 동안 일하면 적어도 223만 6300원을 받게 돼요.",
+        "최저임금은 일하는 사람 쪽, 회사를 운영하는 사람 쪽, 그리고 전문가들이 함께 모인 최저임금위원회에서 정해요. 이번에는 의견이 하나로 모이지 않아 [[투표]]로 정했어요.",
+        "이번 결정으로 약 300만 명의 일하는 사람이 영향을 받을 거래요. 최저임금은 해마다 새로 정해요."
+      ],
+      "idea": {
+        "id": "what-is-a-wage",
+        "title": "임금은 왜 받을까요?",
+        "text": [
+          "사람들은 시간과 힘, 솜씨를 써서 일을 해요. 그 대가로 받는 돈이 **임금**이에요.",
+          "일한 시간이 많을수록 보통 임금도 많아져요. 그래서 '한 시간에 얼마'로 정하는 것을 **시급**이라고 해요.",
+          "최저임금은 너무 적은 돈을 받고 일하는 사람이 없도록 나라가 정한 가장 낮은 시급이에요."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "맞을까요, 틀릴까요?",
+          "items": [
+            {
+              "text": "일한 대가로 받는 돈을 임금이라고 해요.",
+              "answer": true,
+              "why": "맞아요! 시간과 힘을 쓴 대가예요."
+            },
+            {
+              "text": "2027년 최저임금은 한 시간에 1만 320원이에요.",
+              "answer": false,
+              "why": "1만 320원은 올해예요. 새해부터는 1만 700원이에요."
+            },
+            {
+              "text": "최저임금은 한 번 정하면 절대 바뀌지 않아요.",
+              "answer": false,
+              "why": "해마다 새로 정해요."
+            },
+            {
+              "text": "최저임금보다 적게 주는 것은 약속을 어기는 거예요.",
+              "answer": true,
+              "why": "적어도 최저임금만큼은 꼭 줘야 해요."
+            }
+          ],
+          "done": "경제 박사가 다 됐네요! 💡"
+        }
+      },
+      "quiz": [
+        {
+          "q": "2027년 최저임금은 한 시간에 얼마예요?",
+          "options": [
+            "1만 320원",
+            "1만 700원",
+            "2만 원"
+          ],
+          "answer": 1,
+          "why": "새해 1월 1일부터 1만 700원이에요."
+        },
+        {
+          "q": "올해보다 얼마나 올랐어요?",
+          "options": [
+            "380원",
+            "3800원",
+            "38원"
+          ],
+          "answer": 0,
+          "why": "1만 320원에서 380원이 올랐어요."
+        },
+        {
+          "q": "최저임금은 어디에서 정해요?",
+          "options": [
+            "학교",
+            "최저임금위원회",
+            "은행"
+          ],
+          "answer": 1,
+          "why": "여러 사람이 모인 최저임금위원회에서 정해요."
+        }
+      ],
+      "think": "내가 가게 주인이라면 일하는 사람에게 시급을 얼마 주고 싶나요? 왜 그렇게 생각해요?",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026071500171498067"
+        },
+        {
+          "name": "택스넷",
+          "url": "https://www.taxnet.co.kr/contents/taxnetpost/post-detail?id=4905"
+        }
+      ],
+      "words": {
+        "임금": {
+          "word": "임금",
+          "ko": "임금: 일을 한 대가로 받는 돈",
+          "en": "Money people get for the work they do.",
+          "example": "아빠는 한 달 동안 일한 임금을 은행에서 받아요."
+        },
+        "최저임금": {
+          "word": "최저임금",
+          "ko": "최저임금: 일한 사람에게 적어도 이만큼은 줘야 한다고 나라가 정한 가장 낮은 임금",
+          "en": "The lowest pay per hour that the law says workers must get.",
+          "example": "편의점에서 일하는 사람도 최저임금보다 적게 받으면 안 돼요."
+        },
+        "투표": {
+          "word": "투표",
+          "ko": "투표: 여러 사람이 각자 원하는 것을 골라 그 수로 정하는 방법",
+          "en": "A way to decide something by counting what each person chooses.",
+          "example": "우리 반은 소풍 장소를 투표로 정했어요."
+        }
+      }
+    },
+    {
+      "id": "nba-christmas",
+      "lang": "en",
+      "section": "Sports",
+      "place": "USA",
+      "minutes": 3,
+      "emoji": "🏀",
+      "emoji2": "🎄",
+      "title": "Five NBA basketball games light up Christmas Day",
+      "teaser": "In America, Christmas basketball is a tradition that started in 1947.",
+      "paragraphs": [
+        "On Christmas Day, American basketball fans get a big present: five NBA games, one after another, from lunchtime until late at night.",
+        "The first game is the New York Knicks against the San Antonio Spurs. The last one is the Golden State Warriors against the Denver Nuggets. The Boston Celtics, Los Angeles Lakers and Minnesota Timberwolves play at home too.",
+        "Here's a [[time zone]] puzzle. The first game starts at noon on December 25 in New York. In Korea, that is 2 a.m. on December 26! So Korean fans can watch most games on the morning of the 26th.",
+        "Star player LeBron James now plays for the Philadelphia 76ers. He goes back to Los Angeles to play his old team, the Lakers. It will be his 21st Christmas game, a [[record]]!",
+        "NBA teams first played on Christmas back in 1947. Playing on this holiday is now a [[tradition]], like Boxing Day soccer in England."
+      ],
+      "idea": {
+        "id": "time-zones",
+        "title": "Why is it night in Korea when it's noon in New York?",
+        "text": [
+          "Earth spins around once every day. Only half of Earth faces the Sun at a time, so it is day on one side and night on the other.",
+          "To keep clocks matching the Sun, the world is split into **time zones**. Korea is 14 hours ahead of New York in winter.",
+          "So when Americans eat Christmas lunch, people in Korea are fast asleep!"
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Put the games in order, from first to last.",
+          "items": [
+            "Knicks vs. Spurs (noon in New York)",
+            "Celtics vs. Heat (2:30 p.m.)",
+            "Lakers vs. 76ers (5 p.m.)",
+            "Timberwolves vs. Thunder (8 p.m.)",
+            "Warriors vs. Nuggets (10:30 p.m.)"
+          ],
+          "done": "Great timekeeping! ⏰"
+        }
+      },
+      "quiz": [
+        {
+          "q": "How many NBA games are on Christmas Day?",
+          "options": [
+            "Two",
+            "Five",
+            "Ten"
+          ],
+          "answer": 1,
+          "why": "There are five games, from noon until late at night."
+        },
+        {
+          "q": "When the first game starts in New York, what day is it in Korea?",
+          "options": [
+            "December 24",
+            "December 25",
+            "December 26"
+          ],
+          "answer": 2,
+          "why": "Korea is ahead of New York, so it's already 2 a.m. on the 26th."
+        },
+        {
+          "q": "When did NBA teams first play on Christmas?",
+          "options": [
+            "1947",
+            "1990",
+            "2024"
+          ],
+          "answer": 0,
+          "why": "The Christmas tradition started in 1947."
+        }
+      ],
+      "think": "If you could pick two teams to play on your birthday, which would you choose, and why?",
+      "sources": [
+        {
+          "name": "NBC New York",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/"
+        },
+        {
+          "name": "CBS Sports",
+          "url": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
+        }
+      ],
+      "words": {
+        "time zone": {
+          "word": "time zone",
+          "say": "TIME zohn",
+          "ko": "시간대: 같은 시각을 쓰는 지구의 한 지역",
+          "en": "An area of the world where everyone uses the same clock time.",
+          "example": "Korea and Japan are in the same time zone."
+        },
+        "record": {
+          "word": "record",
+          "say": "REK-erd",
+          "ko": "기록: 지금까지 누구도 해내지 못한 가장 높은(많은) 결과",
+          "en": "The best or most that anyone has ever done.",
+          "example": "She set a new school record for the long jump."
+        },
+        "tradition": {
+          "word": "tradition",
+          "say": "truh-DISH-un",
+          "ko": "전통: 오랫동안 같은 방법으로 이어 온 일",
+          "en": "Something people have done the same way for a long time.",
+          "example": "Eating tteokguk on New Year's Day is a Korean tradition."
+        }
+      }
+    },
+    {
+      "id": "science-top-ten",
+      "lang": "ko",
+      "section": "과학",
+      "place": "대한민국",
+      "minutes": 3,
+      "emoji": "🔬",
+      "emoji2": "🤖",
+      "title": "올해의 과학 뉴스 10가지! 마라톤 뛴 로봇 개도 뽑혔어요",
+      "teaser": "4만 명이 넘는 사람이 투표해서 올해 한국의 과학 뉴스를 골랐어요.",
+      "paragraphs": [
+        "한 해가 끝나 가요. 올해 우리나라에서는 어떤 과학 소식이 가장 중요했을까요? 한국과학기술단체총연합회(과총)가 '올해의 10대 과학기술 뉴스'를 발표했어요.",
+        "후보는 모두 289개 소식이었어요. 전문가들이 두 번 살펴보고, 사람들의 투표도 함께 받았어요. 투표에는 4만 3155명이 참여했어요. 작년보다 5배 넘게 많은 사람이에요!",
+        "뽑힌 뉴스에는 우리 [[로켓]] 누리호의 5번째 발사 성공이 있어요. 10월 7일, 전라남도 고흥의 나로우주센터에서 우주로 날아올랐어요.",
+        "KAIST 연구팀이 만든 네 발 로봇 '라이보2'도 뽑혔어요. 라이보2는 42.195km 마라톤을 4시간 19분 52초 만에 끝까지 달렸어요. 중간에 [[배터리]]를 한 번도 충전하지 않았어요. 세계 최초래요!",
+        "햇빛으로 전기를 만드는 새로운 태양 전지의 성능을 높인 연구 등도 [[선정]]됐어요. 내년에는 또 어떤 놀라운 과학 소식이 나올까요?"
+      ],
+      "idea": {
+        "id": "how-batteries-work",
+        "title": "배터리는 어떻게 힘을 줄까요?",
+        "text": [
+          "배터리는 전기를 만들 수 있는 **에너지**를 안에 담아 두는 통이에요.",
+          "로봇이나 휴대폰을 쓰면 배터리 속 에너지가 조금씩 줄어요. 다 쓰면 충전해서 다시 채워요.",
+          "같은 배터리로 더 오래 움직이려면 에너지를 아껴 쓰는 똑똑한 설계가 필요해요. 라이보2는 에너지를 잘 아껴서 마라톤을 끝까지 달릴 수 있었어요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "배터리로 움직이는 것과 아닌 것을 나눠 보세요.",
+          "choices": [
+            "배터리로 움직여요",
+            "배터리가 필요 없어요"
+          ],
+          "items": [
+            {
+              "text": "휴대폰",
+              "answer": "배터리로 움직여요"
+            },
+            {
+              "text": "종이비행기",
+              "answer": "배터리가 필요 없어요"
+            },
+            {
+              "text": "TV 리모컨",
+              "answer": "배터리로 움직여요"
+            },
+            {
+              "text": "자전거",
+              "answer": "배터리가 필요 없어요"
+            },
+            {
+              "text": "로봇 개 라이보2",
+              "answer": "배터리로 움직여요"
+            }
+          ],
+          "done": "척척박사예요! 🔋"
+        }
+      },
+      "quiz": [
+        {
+          "q": "투표에 참여한 사람은 몇 명이에요?",
+          "options": [
+            "289명",
+            "4만 3155명",
+            "100만 명"
+          ],
+          "answer": 1,
+          "why": "4만 3155명이 투표했어요. 289는 후보 소식의 수예요."
+        },
+        {
+          "q": "로봇 개 라이보2는 무엇을 했어요?",
+          "options": [
+            "마라톤을 끝까지 달렸어요",
+            "우주에 다녀왔어요",
+            "바다를 헤엄쳤어요"
+          ],
+          "answer": 0,
+          "why": "42.195km 마라톤을 충전 없이 달렸어요."
+        },
+        {
+          "q": "누리호는 어디에서 발사됐어요?",
+          "options": [
+            "서울",
+            "부산",
+            "고흥 나로우주센터"
+          ],
+          "answer": 2,
+          "why": "전라남도 고흥의 나로우주센터에서 발사됐어요."
+        }
+      ],
+      "think": "내가 로봇을 만든다면 어떤 일을 하는 로봇을 만들고 싶나요?",
+      "sources": [
+        {
+          "name": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122316290823206"
+        },
+        {
+          "name": "KAIST 뉴스",
+          "url": "https://www.kaist.ac.kr/news/html/news/?mode=V&mng_no=67550"
+        }
+      ],
+      "words": {
+        "로켓": {
+          "word": "로켓",
+          "ko": "로켓: 불을 뿜는 힘으로 아주 빠르게 하늘과 우주로 날아가는 기계",
+          "en": "A machine that shoots out hot gas to fly very fast into space.",
+          "example": "누리호는 우리나라가 만든 로켓이에요."
+        },
+        "배터리": {
+          "word": "배터리",
+          "ko": "배터리(전지): 전기를 쓸 수 있게 에너지를 담아 두는 물건",
+          "en": "A thing that stores energy so machines can use electricity.",
+          "example": "장난감 자동차 배터리가 다 닳아서 새로 바꿨어요."
+        },
+        "선정": {
+          "word": "선정",
+          "ko": "선정: 여러 가지 가운데 골라서 정하는 것",
+          "en": "Choosing one or more from many.",
+          "example": "내 그림이 학교 대표 작품으로 선정됐어요."
+        }
+      }
+    }
+  ],
+  "word": {
+    "word": "임금",
+    "other": "wage",
+    "meaning": "일을 한 대가로 받는 돈. Money people get for the work they do.",
+    "example": "새해부터 한 시간 일하면 임금을 적어도 1만 700원 받아요."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "The robot dog Raibo2 ran a full marathon on one battery charge, and it finished in 4 hours, 19 minutes and 52 seconds!"
+  }
+}
