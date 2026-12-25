@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-26",
+  "stories": [
+    {
+      "id": "apollo-moon-soil",
+      "lang": "en",
+      "section": "Space",
+      "place": "The Moon",
+      "minutes": 3,
+      "emoji": "🌕",
+      "emoji2": "🧪",
+      "title": "Moon soil kept sealed since 1972 holds a strange surprise",
+      "teaser": "Rocks brought back by Apollo 17 have a kind of sulfur that is very different from Earth's.",
+      "paragraphs": [
+        "In 1972, two astronauts on Apollo 17, NASA's last Apollo mission, collected soil from a valley on the Moon. They pushed a long tube about 60 centimeters into the ground and brought it back to Earth.",
+        "NASA sealed the tube and kept it closed for many years. The plan was to wait until scientists had better tools. Now that day has come, and scientists are studying the [[sample]] with machines that did not exist in 1972.",
+        "James Dottin, a scientist at Brown University in the United States, looked at tiny bits of old volcanic rock in the soil. These bits seemed to come from the Moon's [[mantle]], the thick rocky layer deep inside it. He studied the [[sulfur]] in them.",
+        "Earth and the Moon are alike in many ways, so he expected the sulfur to look like Earth's. It didn't! One kind of sulfur, called sulfur-33, was unusually low. He said it was very different from anything we find on Earth.",
+        "Why? Maybe the young Moon once had a thin [[atmosphere]], and sunlight changed the sulfur. Or maybe it is left over from Theia, a body as big as Mars that crashed into the young Earth and helped make the Moon. Scientists don't know yet."
+      ],
+      "idea": {
+        "id": "how-the-moon-formed",
+        "title": "How did the Moon form?",
+        "text": [
+          "Most scientists think that long, long ago, a body about as big as Mars crashed into the young Earth. Scientists call it **Theia**.",
+          "The crash threw hot rock into space. The pieces circled around Earth and slowly clumped together into one big ball: our **Moon**.",
+          "That is why Moon rocks are a lot like Earth rocks. Clues like the strange sulfur help scientists check this idea."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Many scientists think the Moon formed after a big crash with the young Earth.",
+              "answer": true,
+              "why": "Yes! A body called Theia may have hit Earth."
+            },
+            {
+              "text": "Theia was about as small as a car.",
+              "answer": false,
+              "why": "It was about as big as the planet Mars."
+            },
+            {
+              "text": "Moon rocks are a lot like Earth rocks.",
+              "answer": true,
+              "why": "They are alike in many ways, which is a clue they share a history."
+            },
+            {
+              "text": "The Moon is made of cheese.",
+              "answer": false,
+              "why": "It is made of rock and dust!"
+            }
+          ],
+          "done": "Great thinking, space explorer! 🚀"
+        }
+      },
+      "quiz": [
+        {
+          "q": "When was the Moon soil collected?",
+          "options": [
+            "In 1972",
+            "Last year",
+            "In 1872"
+          ],
+          "answer": 0,
+          "why": "Astronauts on Apollo 17 collected it in 1972."
+        },
+        {
+          "q": "Why did NASA keep the tube closed for so long?",
+          "options": [
+            "They forgot about it",
+            "They waited for better tools",
+            "It was too heavy to open"
+          ],
+          "answer": 1,
+          "why": "NASA saved it until scientists had better machines."
+        },
+        {
+          "q": "What was surprising about the sulfur?",
+          "options": [
+            "It was the same as Earth's",
+            "It was glowing",
+            "It was very different from Earth's"
+          ],
+          "answer": 2,
+          "why": "One kind of sulfur, sulfur-33, was unusually low."
+        }
+      ],
+      "think": "If you could seal a box today for scientists to open in 50 years, what would you put inside?",
+      "sources": [
+        {
+          "name": "ScienceDaily (Brown University)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+        }
+      ],
+      "words": {
+        "sample": {
+          "word": "sample",
+          "say": "SAM-pul",
+          "ko": "표본: 연구하려고 조금 떼어 낸 물건의 일부",
+          "en": "A small part of something that scientists collect to study.",
+          "example": "The doctor took a sample of my blood to check it."
+        },
+        "mantle": {
+          "word": "mantle",
+          "say": "MAN-tul",
+          "ko": "맨틀: 행성이나 달의 겉껍질 아래에 있는 두꺼운 암석 층",
+          "en": "The thick layer of rock under the outside crust of a planet or moon.",
+          "example": "Hot rock from the mantle can rise up in a volcano."
+        },
+        "sulfur": {
+          "word": "sulfur",
+          "say": "SUL-fur",
+          "ko": "황: 노란색을 띠고 화산 근처에서 자주 보이는 물질",
+          "en": "A yellow material often found near volcanoes.",
+          "example": "Rotten eggs smell bad because of sulfur."
+        },
+        "atmosphere": {
+          "word": "atmosphere",
+          "say": "AT-muss-feer",
+          "ko": "대기: 행성이나 달을 둘러싼 공기층",
+          "en": "The layer of air around a planet or moon.",
+          "example": "Earth's atmosphere keeps us warm and lets us breathe."
+        }
+      }
+    },
+    {
+      "id": "christmas-volleyball",
+      "lang": "ko",
+      "section": "스포츠",
+      "place": "부산",
+      "minutes": 3,
+      "emoji": "🏐",
+      "emoji2": "🎄",
+      "title": "성탄절 배구장이 꽉 찼어요! 4128명 앞에서 대한항공 승리",
+      "teaser": "크리스마스에 부산에서 올 시즌 가장 많은 관중이 배구를 봤어요.",
+      "paragraphs": [
+        "크리스마스인 25일, 부산 강서체육관에서 프로배구 남자부 경기가 열렸어요. 대한항공과 OK저축은행이 맞붙었어요.",
+        "표는 예매를 시작하고 하루도 안 돼 모두 팔렸어요. 이렇게 표가 다 팔리는 것을 [[매진]]이라고 해요. 서서 보는 사람까지 모두 4128명이 왔어요. 올 시즌 V리그 한 경기에서 가장 많은 [[관중]]이에요.",
+        "대한항공은 1세트와 2세트를 25-23, 25-22로 이겼어요. 3세트는 22-25로 졌지만, 4세트를 25-19로 이기며 세트 점수 3-1로 승리했어요.",
+        "대한항공의 케트진스키 선수가 21점으로 팀에서 가장 많은 점수를 냈어요. 대한항공은 올 시즌 OK저축은행과 세 번 만나 세 번 모두 이겼어요.",
+        "이번 승리로 대한항공은 다섯 경기를 내리 이기는 5[[연승]]을 했어요. 승점 27점으로 1등인 [[선두]]가 됐어요. 바로 뒤에는 승점 26점인 한국전력과 현대캐피탈이 있어요."
+      ],
+      "idea": {
+        "id": "volleyball-scoring",
+        "title": "배구는 어떻게 점수를 얻을까요?",
+        "text": [
+          "배구는 공을 바닥에 떨어뜨리지 않고, 세 번 안에 네트 너머 상대 코트로 넘기는 경기예요.",
+          "공이 상대 코트 바닥에 떨어지거나 상대 팀이 실수하면 우리 팀이 **1점**을 얻어요. 25점을 먼저 내면 그 **세트**를 이겨요.",
+          "다섯 세트 가운데 세 세트를 먼저 이기는 팀이 경기에서 이겨요. 그래서 3-1은 네 세트 만에 끝난 경기예요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "누가 점수를 얻을까요?",
+          "choices": [
+            "우리 팀 점수",
+            "상대 팀 점수"
+          ],
+          "items": [
+            {
+              "text": "우리가 친 공이 상대 코트 바닥에 떨어졌어요.",
+              "answer": "우리 팀 점수"
+            },
+            {
+              "text": "우리 팀 서브가 선 밖으로 나갔어요.",
+              "answer": "상대 팀 점수"
+            },
+            {
+              "text": "우리 팀이 블로킹한 공이 상대 코트에 떨어졌어요.",
+              "answer": "우리 팀 점수"
+            },
+            {
+              "text": "우리 팀이 공을 네 번 만지고 넘겼어요.",
+              "answer": "상대 팀 점수"
+            },
+            {
+              "text": "상대 팀 서브가 네트를 넘지 못했어요.",
+              "answer": "우리 팀 점수"
+            }
+          ],
+          "done": "배구 심판이 다 됐네요! 🏐"
+        }
+      },
+      "quiz": [
+        {
+          "q": "이 경기는 어디에서 열렸나요?",
+          "options": [
+            "서울",
+            "제주",
+            "부산"
+          ],
+          "answer": 2,
+          "why": "부산 강서체육관에서 열렸어요."
+        },
+        {
+          "q": "경기장에 온 관중은 모두 몇 명이었나요?",
+          "options": [
+            "4128명",
+            "412명",
+            "41280명"
+          ],
+          "answer": 0,
+          "why": "서서 본 사람까지 4128명이 왔어요."
+        },
+        {
+          "q": "대한항공은 세트 점수 몇 대 몇으로 이겼나요?",
+          "options": [
+            "3-0",
+            "3-1",
+            "3-2"
+          ],
+          "answer": 1,
+          "why": "세 세트를 이기고 한 세트를 졌어요."
+        }
+      ],
+      "think": "크리스마스에 가족과 함께 경기를 보러 간다면 어떤 운동 경기를 보고 싶나요?",
+      "sources": [
+        {
+          "name": "이데일리",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01636726645682128"
+        }
+      ],
+      "words": {
+        "매진": {
+          "word": "매진",
+          "ko": "매진: 표나 물건이 하나도 남지 않고 모두 팔림",
+          "en": "When all the tickets or things are sold out.",
+          "example": "인기 있는 영화는 표가 금방 매진돼요."
+        },
+        "관중": {
+          "word": "관중",
+          "ko": "관중: 경기나 공연을 보러 온 사람들",
+          "en": "The people who come to watch a game or show.",
+          "example": "관중이 모두 일어나 박수를 쳤어요."
+        },
+        "연승": {
+          "word": "연승",
+          "ko": "연승: 경기에서 계속 이어서 이김",
+          "en": "Winning game after game in a row.",
+          "example": "우리 반 축구팀이 3연승을 해서 모두 신이 났어요."
+        },
+        "선두": {
+          "word": "선두",
+          "ko": "선두: 순위나 줄에서 맨 앞, 1등 자리",
+          "en": "First place, at the very front.",
+          "example": "달리기에서 내 친구가 끝까지 선두를 지켰어요."
+        }
+      }
+    },
+    {
+      "id": "boxing-day-sales",
+      "lang": "en",
+      "section": "Money",
+      "place": "Australia",
+      "minutes": 3,
+      "emoji": "🛍️",
+      "emoji2": "🏷️",
+      "title": "Australians expected to spend a record amount at Boxing Day sales",
+      "teaser": "Shoppers may spend more money than ever, but prices are going up too.",
+      "paragraphs": [
+        "In Australia, the day after Christmas is called Boxing Day. It is a holiday, and many shops have big sales. Lots of things get a [[discount]], so they cost less than usual.",
+        "This year, Australians are expected to spend about 1.64 billion Australian dollars at Boxing Day sales. That would be a record! It is 3.6 percent more than last year.",
+        "Shoppers are expected to spend the most on things for the home, about 499 million dollars. Food comes next, at about 394 million dollars. Clothes and shoes come after that.",
+        "But there is a catch. [[Inflation]] in Australia is 4.9 percent, which means prices have gone up a lot. Spending is growing more slowly than prices, so people may not be buying much more stuff. Many families are being careful with money after a hard year.",
+        "Shops called [[retailers|retailer]] hope a busy day will help them sell extra stock. One expert also had advice for shoppers: before paying for a deal you see online, check it on the shop's own website."
+      ],
+      "idea": {
+        "id": "what-is-inflation",
+        "title": "What is inflation?",
+        "text": [
+          "**Inflation** means that the prices of many things slowly go up over time.",
+          "Say a toy costs 10,000 won this year. With 5 percent inflation, the same toy would cost about 10,500 won next year.",
+          "If prices go up faster than the money you have, you can buy a little less than before. That is why people watch inflation closely."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Inflation means prices of many things go up over time.",
+              "answer": true,
+              "why": "Yes! That is what inflation means."
+            },
+            {
+              "text": "When there is inflation, the same snack usually costs less next year.",
+              "answer": false,
+              "why": "It usually costs a little more."
+            },
+            {
+              "text": "If prices rise faster than your money, you can buy a little less.",
+              "answer": true,
+              "why": "Each thing costs more, so your money doesn't go as far."
+            },
+            {
+              "text": "A discount makes something cost more.",
+              "answer": false,
+              "why": "A discount makes it cost less."
+            }
+          ],
+          "done": "You're a money whiz! 💡"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What is Boxing Day in Australia?",
+          "options": [
+            "The day after Christmas",
+            "The first day of school",
+            "A day for boxing matches"
+          ],
+          "answer": 0,
+          "why": "It is the day after Christmas, and many shops have sales."
+        },
+        {
+          "q": "What do shoppers spend the most on?",
+          "options": [
+            "Clothes",
+            "Toys",
+            "Things for the home"
+          ],
+          "answer": 2,
+          "why": "Things for the home are expected to be about 499 million dollars."
+        },
+        {
+          "q": "Why may people not be buying much more stuff?",
+          "options": [
+            "Shops are closed",
+            "Prices went up faster than spending",
+            "It is snowing"
+          ],
+          "answer": 1,
+          "why": "Inflation is 4.9 percent, but spending grew 3.6 percent."
+        }
+      ],
+      "think": "If a shop had a big sale, what would you want to buy, and how would you check it's a good deal?",
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+        }
+      ],
+      "words": {
+        "discount": {
+          "word": "discount",
+          "say": "DIS-kount",
+          "ko": "할인: 원래 가격보다 값을 깎아 주는 것",
+          "en": "Money taken off the usual price.",
+          "example": "The store gave us a discount, so the shoes were cheaper."
+        },
+        "Inflation": {
+          "word": "inflation",
+          "say": "in-FLAY-shun",
+          "ko": "물가 상승(인플레이션): 여러 물건의 값이 시간이 지나며 오르는 것",
+          "en": "When the prices of many things go up over time.",
+          "example": "Because of inflation, my favorite snack costs more this year."
+        },
+        "retailer": {
+          "word": "retailer",
+          "say": "REE-tay-ler",
+          "ko": "소매점: 물건을 사람들에게 직접 파는 가게나 회사",
+          "en": "A shop or company that sells things to people.",
+          "example": "The toy retailer opened a new store in our town."
+        }
+      }
+    },
+    {
+      "id": "cold-wave-minus-16",
+      "lang": "ko",
+      "section": "날씨",
+      "place": "대한민국",
+      "minutes": 3,
+      "emoji": "🥶",
+      "emoji2": "❄️",
+      "title": "오늘 아침 영하 16도까지! 꽁꽁 한파가 왔어요",
+      "teaser": "크리스마스 밤부터 전국 대부분에 한파특보가 내려졌어요.",
+      "paragraphs": [
+        "크리스마스에 아주 강한 추위가 찾아왔어요. 기상청은 25일 밤 9시부터 전국 235곳 가운데 220곳에 [[한파특보]]를 내리기로 했어요. 거의 온 나라가 꽁꽁 언 거예요.",
+        "오늘 26일 토요일 아침 가장 낮은 기온은 영하 16도에서 영하 4도 사이로 예보됐어요. 낮에도 영하 8도에서 0도 사이에 머물러서 하루 종일 추워요.",
+        "찬 바람도 세게 불어요. 그래서 우리 몸이 느끼는 [[체감온도]]는 실제 기온보다 더 낮을 수 있어요. 내일 일요일 아침도 영하 16도까지 떨어질 수 있어요.",
+        "정부는 밖에 나갈 때 따뜻한 옷과 장갑을 챙기고, 오래 밖에 있지 말라고 당부했어요. 수도관이 얼어서 터지는 [[동파]]를 막으려면 수도계량기와 수도관을 미리 따뜻하게 감싸 두는 게 좋아요.",
+        "다행히 강추위는 28일 월요일부터 조금씩 풀리고, 29일에는 기온이 [[평년]] 수준으로 돌아올 거라고 해요."
+      ],
+      "idea": {
+        "id": "water-expands-when-frozen",
+        "title": "물이 얼면 왜 수도관이 터질까요?",
+        "text": [
+          "대부분의 물질은 차가워지면 조금 줄어들어요. 그런데 **물**은 달라요. 얼음이 되면 부피가 약 10분의 1만큼 **커져요**.",
+          "그래서 수도관 속 물이 꽁꽁 얼면, 커진 얼음이 관을 안쪽에서 밀어 터뜨릴 수 있어요. 이것이 **동파**예요.",
+          "냉동실에 물을 꽉 채운 병을 넣으면 병이 깨지는 것도 같은 까닭이에요."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "수도관이 터지는 순서대로 눌러 보세요.",
+          "items": [
+            "기온이 영하로 뚝 떨어져요.",
+            "수도관 속 물이 점점 차가워져요.",
+            "물이 얼음으로 변하면서 부피가 커져요.",
+            "커진 얼음이 수도관을 밀어서 터뜨려요."
+          ],
+          "done": "꽁꽁 과학 박사 탄생! 🧊"
+        }
+      },
+      "quiz": [
+        {
+          "q": "전국 235곳 가운데 몇 곳에 한파특보가 내려졌나요?",
+          "options": [
+            "22곳",
+            "220곳",
+            "235곳 모두"
+          ],
+          "answer": 1,
+          "why": "220곳에 한파특보가 내려졌어요."
+        },
+        {
+          "q": "바람이 세게 불면 체감온도는 어떻게 될까요?",
+          "options": [
+            "실제 기온보다 더 낮아요",
+            "실제 기온보다 더 높아요",
+            "똑같아요"
+          ],
+          "answer": 0,
+          "why": "찬 바람 때문에 더 춥게 느껴져요."
+        },
+        {
+          "q": "강추위는 언제부터 조금씩 풀린다고 했나요?",
+          "options": [
+            "오늘 오후",
+            "28일 월요일",
+            "다음 달"
+          ],
+          "answer": 1,
+          "why": "28일부터 누그러지고 29일엔 평년 기온으로 돌아와요."
+        }
+      ],
+      "think": "아주 추운 날 밖에 나간다면, 몸을 따뜻하게 하려고 무엇을 챙기고 싶나요?",
+      "sources": [
+        {
+          "name": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122520767"
+        }
+      ],
+      "words": {
+        "한파특보": {
+          "word": "한파특보",
+          "ko": "한파특보: 아주 심한 추위가 올 때 기상청이 조심하라고 알리는 것",
+          "en": "A warning from the weather agency that very cold weather is coming.",
+          "example": "한파특보가 내려져서 우리는 목도리를 두 겹으로 둘렀어요."
+        },
+        "체감온도": {
+          "word": "체감온도",
+          "ko": "체감온도: 바람 등 때문에 우리 몸이 실제로 느끼는 온도",
+          "en": "How cold it feels on your body, for example because of the wind.",
+          "example": "바람이 불어서 체감온도는 영하 10도처럼 느껴졌어요."
+        },
+        "동파": {
+          "word": "동파",
+          "ko": "동파: 추위에 물이 얼어서 수도관 같은 것이 터짐",
+          "en": "When pipes burst because the water inside freezes.",
+          "example": "동파를 막으려고 아빠가 수도계량기를 헌 옷으로 감쌌어요."
+        },
+        "평년": {
+          "word": "평년",
+          "ko": "평년: 보통 해, 오랫동안의 평균과 비슷한 정도",
+          "en": "A normal year, or what is usual on average.",
+          "example": "올해 겨울은 평년보다 눈이 많이 왔어요."
+        }
+      }
+    }
+  ],
+  "word": {
+    "word": "inflation",
+    "say": "in-FLAY-shun",
+    "other": "물가 상승 · 인플레이션",
+    "meaning": "When the prices of many things go up over time.",
+    "example": "Because of inflation, a bag of candy costs a little more than it did last year."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "The Apollo 17 astronauts pushed a tube about 60 centimeters into the Moon's soil, and some of that soil stayed sealed for decades, waiting for better tools!"
+  }
+}
