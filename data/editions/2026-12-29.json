@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "id": "curious-baboons",
+      "lang": "en",
+      "section": "Science",
+      "place": "Rousset, France",
+      "minutes": 3,
+      "emoji": "🐒",
+      "emoji2": "🧩",
+      "title": "Some baboons pick the harder puzzle, just to learn!",
+      "teaser": "Two baboons kept choosing tricky games, even when easy ones gave more food.",
+      "paragraphs": [
+        "Scientists in France watched 22 baboons play games on touchscreen computers. The baboons could walk into special game booths whenever they wanted. Every right answer gave them a little bit of food.",
+        "In each game, a baboon had to find one [[symbol]] on the screen. In easy games, it was the only symbol there. In harder games, up to three wrong symbols were mixed in. Each baboon played 1,500 times.",
+        "Before each game, the baboons could pick an easy one or a harder one. Most of them chose the easiest game about two out of every three times. That makes sense, because easy games mean more food!",
+        "But two baboons, named Mako and Lome, kept picking the harder games, even when that meant getting less food. The scientists think they may have been [[curious]] and enjoyed getting better at something.",
+        "The scientists say more [[experiments|experiment]] are needed. These baboons live with people and are very well trained, so baboons in the wild might act differently. The study was published in a science journal called PLOS One."
+      ],
+      "words": {
+        "symbol": {
+          "word": "symbol",
+          "say": "SIM-bul",
+          "ko": "기호: 어떤 뜻을 나타내는 그림이나 표시",
+          "en": "A shape or picture that stands for something.",
+          "example": "A heart is a symbol for love."
+        },
+        "curious": {
+          "word": "curious",
+          "say": "KYOOR-ee-us",
+          "ko": "호기심이 많은: 새로운 것을 알고 싶어 하는",
+          "en": "Wanting to know or learn something new.",
+          "example": "The curious puppy sniffed every box in the room."
+        },
+        "experiment": {
+          "word": "experiment",
+          "say": "ex-PAIR-ih-ment",
+          "ko": "실험: 무엇이 사실인지 알아보려고 해 보는 시험",
+          "en": "A test that scientists do to find out if an idea is true.",
+          "example": "Our class did an experiment to see which ball bounces highest."
+        }
+      },
+      "idea": {
+        "id": "practice-and-learning",
+        "title": "How does practice help your brain learn?",
+        "text": [
+          "Every time you practise something, the paths in your brain that do that job get stronger. That is why reading or riding a bike gets easier over time.",
+          "Easy tasks feel nice, but tasks that are a little bit hard help you learn the most. Mistakes are part of learning, because they show your brain what to fix.",
+          "Many people feel happy when they notice they are getting better. Scientists wanted to know if animals can feel that too."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Practising something can make it easier over time.",
+              "answer": true,
+              "why": "Practice makes the paths in your brain stronger."
+            },
+            {
+              "text": "Making a mistake means you can't learn.",
+              "answer": false,
+              "why": "Mistakes show your brain what to fix next time."
+            },
+            {
+              "text": "All the baboons always chose the hardest games.",
+              "answer": false,
+              "why": "Most chose easy games about two out of three times."
+            },
+            {
+              "text": "A task that is a little hard can help you learn more.",
+              "answer": true,
+              "why": "A small challenge makes your brain work and grow."
+            }
+          ],
+          "done": "Super brain power! 🧠"
+        }
+      },
+      "quiz": [
+        {
+          "q": "How many baboons took part?",
+          "options": [
+            "12",
+            "22",
+            "1,500"
+          ],
+          "answer": 1,
+          "why": "22 baboons played the touchscreen games."
+        },
+        {
+          "q": "What made a game harder?",
+          "options": [
+            "More wrong symbols",
+            "A smaller screen",
+            "Less light"
+          ],
+          "answer": 0,
+          "why": "Hard games had up to three wrong symbols mixed in."
+        },
+        {
+          "q": "What did Mako and Lome do?",
+          "options": [
+            "They stopped playing",
+            "They ate all the food",
+            "They kept picking harder games"
+          ],
+          "answer": 2,
+          "why": "They chose hard games even when it meant less food."
+        }
+      ],
+      "think": "What is something hard you are learning right now, and how does it feel when you get better at it?",
+      "sources": [
+        {
+          "name": "ScienceDaily (PLOS One study)",
+          "url": "https://sciencedaily.com/releases/2026/12/261222065115.htm"
+        }
+      ]
+    },
+    {
+      "id": "card-points",
+      "lang": "ko",
+      "section": "경제",
+      "place": "전국",
+      "minutes": 3,
+      "emoji": "💳",
+      "emoji2": "🏪",
+      "title": "흩어진 카드 포인트, 동네에서 쓰는 돈으로 바꿀 수 있대요",
+      "teaser": "정부가 남은 카드 포인트를 지역화폐로 바꾸는 계획을 내놨어요.",
+      "paragraphs": [
+        "카드로 물건을 사면 [[포인트]]가 조금씩 쌓여요. 그런데 여러 카드에 조금씩 흩어져 있어서, 잊어버리고 쓰지 못하는 포인트가 많아요.",
+        "정부는 22일 내년 경제 계획을 발표했어요. 그중 하나는 여러 카드에 남은 포인트를 모아서 [[지역화폐]]로 바꿀 수 있게 하는 거예요. 지역화폐는 우리 지역 가게에서 쓸 수 있는 돈이에요.",
+        "이 일은 2027년 5월쯤부터 시작할 계획이에요. 휴대폰 앱에서 내 포인트가 모두 얼마인지 한눈에 보고, 얼마를 바꿀지 직접 고를 수 있어요.",
+        "정부는 포인트를 바꿀 때 조금 더 얹어 주는 [[혜택]]도 생각하고 있대요. 나중에는 KTX 포인트처럼 카드가 아닌 다른 포인트도 바꿀 수 있게 할 수 있어요.",
+        "이렇게 하면 잠자던 포인트가 동네 가게에서 쓰여서 동네 가게에도 도움이 될 수 있어요. 아직은 계획이라서 자세한 내용은 바뀔 수도 있어요."
+      ],
+      "words": {
+        "포인트": {
+          "word": "포인트",
+          "ko": "물건을 살 때 쌓여서 나중에 돈처럼 쓸 수 있는 점수",
+          "en": "Points: a score you collect when you buy things, and can use like money later.",
+          "example": "빵집에서 모은 포인트로 우유를 샀어요."
+        },
+        "지역화폐": {
+          "word": "지역화폐",
+          "ko": "정해진 지역의 가게에서만 쓸 수 있는 돈",
+          "en": "Local money: money you can only spend in shops in one area.",
+          "example": "할머니는 지역화폐로 시장에서 과일을 사셨어요."
+        },
+        "혜택": {
+          "word": "혜택",
+          "ko": "좋은 점이나 도움을 받는 것",
+          "en": "Benefit: something good or helpful that you get.",
+          "example": "도서관 회원이 되면 책을 빌리는 혜택이 있어요."
+        }
+      },
+      "idea": {
+        "id": "forms-of-money",
+        "title": "돈은 여러 가지 모양이 있어요",
+        "text": [
+          "옛날에는 조개껍데기나 쌀을 돈처럼 쓰기도 했어요. 지금은 **동전**과 **지폐**처럼 손에 잡히는 돈이 있어요.",
+          "손에 잡히지 않는 돈도 있어요. 은행 통장에 들어 있는 돈, 카드 포인트, 휴대폰 앱 속 지역화폐는 숫자로만 있지만 물건을 살 수 있어요.",
+          "모양은 달라도, 사람들이 '이걸로 물건을 사고팔 수 있다'고 믿기 때문에 돈이 돼요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "손에 잡히는 돈일까, 숫자로만 있는 돈일까?",
+          "choices": [
+            "손에 잡히는 돈",
+            "숫자로만 있는 돈"
+          ],
+          "items": [
+            {
+              "text": "500원 동전",
+              "answer": "손에 잡히는 돈"
+            },
+            {
+              "text": "카드에 쌓인 포인트",
+              "answer": "숫자로만 있는 돈"
+            },
+            {
+              "text": "만 원짜리 지폐",
+              "answer": "손에 잡히는 돈"
+            },
+            {
+              "text": "은행 통장에 들어 있는 돈",
+              "answer": "숫자로만 있는 돈"
+            },
+            {
+              "text": "종이로 된 상품권",
+              "answer": "손에 잡히는 돈"
+            },
+            {
+              "text": "휴대폰 앱 속 지역화폐",
+              "answer": "숫자로만 있는 돈"
+            }
+          ],
+          "done": "돈 박사가 됐네요! 💰"
+        }
+      },
+      "quiz": [
+        {
+          "q": "남은 카드 포인트를 무엇으로 바꿀 수 있게 하려는 건가요?",
+          "options": [
+            "지역화폐",
+            "금",
+            "외국 돈"
+          ],
+          "answer": 0,
+          "why": "여러 카드의 포인트를 모아 지역화폐로 바꾸는 계획이에요."
+        },
+        {
+          "q": "이 일은 언제쯤 시작할 계획인가요?",
+          "options": [
+            "2026년 1월",
+            "2027년 5월쯤",
+            "2030년"
+          ],
+          "answer": 1,
+          "why": "2027년 5월쯤부터 시작할 계획이에요."
+        },
+        {
+          "q": "내 포인트가 얼마인지 어디에서 볼 수 있나요?",
+          "options": [
+            "신문",
+            "텔레비전",
+            "휴대폰 앱"
+          ],
+          "answer": 2,
+          "why": "휴대폰 앱에서 한눈에 볼 수 있어요."
+        }
+      ],
+      "think": "우리 가족이 포인트를 모은다면, 그 포인트로 동네 어느 가게에서 무엇을 사고 싶나요?",
+      "sources": [
+        {
+          "name": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122509465564162"
+        }
+      ]
+    },
+    {
+      "id": "arsenal-palace-draw",
+      "lang": "en",
+      "section": "Sports",
+      "place": "London, England",
+      "minutes": 3,
+      "emoji": "⚽",
+      "emoji2": "🥅",
+      "title": "A late header stops Arsenal from pulling further ahead",
+      "teaser": "Premier League leaders Arsenal drew 1-1 with Crystal Palace, so their lead is now four points.",
+      "paragraphs": [
+        "Arsenal are top of England's Premier League. On Sunday, December 27, they played Crystal Palace at Palace's home [[stadium]], Selhurst Park, in London.",
+        "For a long time nobody scored. Then, in the 71st minute, Martin Ødegaard passed the ball forward and Kai Havertz shot it into the bottom corner. The [[VAR]] video referees checked the goal and said it counted.",
+        "Nine minutes later, Palace hit back. Daichi Kamada sent the ball into the box from a set piece, and Axel Disasi jumped and scored with a [[header]]. The game ended 1-1, a [[draw]].",
+        "A draw gives each team one point. After 17 games, Arsenal have 38 points. Manchester City are second with 34, so Arsenal are now four points ahead.",
+        "Arsenal have lost only one league game so far this season. Many teams will play again soon, so the race for the top is still exciting!"
+      ],
+      "words": {
+        "stadium": {
+          "word": "stadium",
+          "say": "STAY-dee-um",
+          "ko": "경기장: 운동 경기를 하고 관중이 보는 큰 장소",
+          "en": "A big place where sports are played and people watch.",
+          "example": "The stadium was full of fans in red scarves."
+        },
+        "VAR": {
+          "word": "VAR",
+          "say": "vee-ay-AR",
+          "ko": "비디오 판독: 심판이 영상을 다시 보고 판정을 확인하는 것",
+          "en": "Referees who watch video replays to check big decisions in a game.",
+          "example": "The players waited while VAR checked the goal."
+        },
+        "header": {
+          "word": "header",
+          "say": "HED-er",
+          "ko": "헤딩: 머리로 공을 치는 것",
+          "en": "Hitting the ball with your head in soccer.",
+          "example": "My friend scored a header from a corner kick."
+        },
+        "draw": {
+          "word": "draw",
+          "say": "DRAW",
+          "ko": "무승부: 두 팀의 점수가 같아 아무도 이기지 못한 경기",
+          "en": "A game that ends with the same score for both teams.",
+          "example": "The game was a draw, 2-2."
+        }
+      },
+      "idea": {
+        "id": "how-var-works",
+        "title": "How does VAR help the referee?",
+        "text": [
+          "The referee on the field has to decide very fast, and some moments are hard to see. So soccer leagues use **VAR**, which means Video Assistant Referee.",
+          "VAR officials sit in a room with many TV screens. They watch replays of big moments, like goals and penalties, and tell the referee if they see a clear mistake.",
+          "The referee on the field still makes the final decision."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "VAR officials watch video replays.",
+              "answer": true,
+              "why": "They look at the moment again on TV screens."
+            },
+            {
+              "text": "VAR checks every single pass in the game.",
+              "answer": false,
+              "why": "It checks big moments, like goals and penalties."
+            },
+            {
+              "text": "The referee on the field makes the final decision.",
+              "answer": true,
+              "why": "VAR helps, but the referee decides."
+            },
+            {
+              "text": "VAR said Havertz's goal did not count.",
+              "answer": false,
+              "why": "VAR checked it and the goal counted."
+            }
+          ],
+          "done": "Great call, ref! 🟨"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Who scored Arsenal's goal?",
+          "options": [
+            "Axel Disasi",
+            "Kai Havertz",
+            "Daichi Kamada"
+          ],
+          "answer": 1,
+          "why": "Kai Havertz scored after a pass from Martin Ødegaard."
+        },
+        {
+          "q": "How did Palace score?",
+          "options": [
+            "With a header",
+            "With a penalty",
+            "From the halfway line"
+          ],
+          "answer": 0,
+          "why": "Axel Disasi jumped and headed the ball in."
+        },
+        {
+          "q": "How many points ahead are Arsenal now?",
+          "options": [
+            "One",
+            "Ten",
+            "Four"
+          ],
+          "answer": 2,
+          "why": "Arsenal have 38 points and Manchester City have 34."
+        }
+      ],
+      "think": "If you were the coach, what would you tell your team at half-time in a game where nobody has scored?",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-x-arsenal-highlights-190500815.html"
+        },
+        {
+          "name": "Football Web Pages",
+          "url": "https://www.footballwebpages.co.uk/premier-league/20261227"
+        }
+      ]
+    },
+    {
+      "id": "first-sunrise-2027",
+      "lang": "ko",
+      "section": "문화",
+      "place": "서울",
+      "minutes": 3,
+      "emoji": "🌅",
+      "emoji2": "🐑",
+      "title": "2027년 첫 해, 서울에서는 아침 7시 47분에 떠요",
+      "teaser": "양의 해 첫날, 서울 15곳에서 해맞이 행사가 열려요.",
+      "paragraphs": [
+        "며칠 뒤면 2027년 새해가 시작돼요. 한국천문연구원은 1월 1일 서울에서 해가 아침 7시 47분쯤 뜰 것이라고 [[예상]]했어요.",
+        "2027년은 정미년이에요. 열두 동물로 해를 부르는 [[띠]]로 보면 양의 해예요. 그래서 서울 용마산 해맞이 행사에는 양 인형 옷과 함께 사진을 찍는 곳도 생긴대요.",
+        "서울시는 산 12곳과 평평한 공원 3곳, 모두 15곳에서 새해 첫 해를 맞는 행사를 열어요. 산에 오르기 힘든 사람은 하늘공원, 삼성해맞이공원, 올림픽공원에서 해를 볼 수 있어요.",
+        "올림픽공원에서는 종을 치는 [[타종]] 행사와 새해 글씨 쓰기도 해요. 직접 가지 못하는 사람은 서울시 누리집에서 온라인으로 해돋이를 볼 수 있어요.",
+        "해 뜨는 시각은 곳마다 조금씩 달라요. 동쪽에 있는 곳일수록 해를 먼저 봐요. 동쪽에 산이나 높은 건물이 있으면, 해가 실제로 보이는 시각은 조금 늦어질 수 있어요."
+      ],
+      "words": {
+        "예상": {
+          "word": "예상",
+          "ko": "앞으로 일어날 일을 미리 생각해 봄",
+          "en": "Prediction: guessing what will happen before it happens.",
+          "example": "내일은 비가 올 것이라고 예상해서 우산을 챙겼어요."
+        },
+        "띠": {
+          "word": "띠",
+          "ko": "태어난 해를 열두 동물 가운데 하나로 나타낸 것",
+          "en": "Zodiac animal: one of 12 animals that stands for each year.",
+          "example": "내 동생은 토끼띠예요."
+        },
+        "타종": {
+          "word": "타종",
+          "ko": "종을 쳐서 소리를 내는 것",
+          "en": "Ringing a big bell.",
+          "example": "새해 첫날 타종 소리가 크게 울렸어요."
+        }
+      },
+      "idea": {
+        "id": "earth-rotation-day-night",
+        "title": "해는 왜 동쪽에서 뜰까요?",
+        "text": [
+          "지구는 하루에 한 바퀴씩 서쪽에서 동쪽으로 빙글빙글 돌아요. 이것을 **자전**이라고 해요.",
+          "지구가 돌기 때문에, 우리 눈에는 해가 동쪽에서 떠서 하늘을 지나 서쪽으로 지는 것처럼 보여요. 해가 비추는 쪽은 낮, 반대쪽은 밤이에요.",
+          "그래서 같은 나라 안에서도 동쪽에 있는 곳이 서쪽보다 먼저 해를 맞아요."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "하루 동안 해가 움직이는 순서대로 놓아 보세요.",
+          "items": [
+            "동쪽 하늘이 밝아지기 시작해요.",
+            "해가 동쪽에서 떠올라요.",
+            "한낮에 해가 하늘 높이 떠 있어요.",
+            "해가 서쪽으로 내려가요.",
+            "해가 지고 밤이 돼요."
+          ],
+          "done": "해의 길을 잘 따라갔어요! ☀️"
+        }
+      },
+      "quiz": [
+        {
+          "q": "1월 1일 서울에서 해는 몇 시쯤 뜰 것으로 예상되나요?",
+          "options": [
+            "아침 6시",
+            "아침 7시 47분",
+            "아침 9시 30분"
+          ],
+          "answer": 1,
+          "why": "한국천문연구원은 7시 47분쯤으로 예상했어요."
+        },
+        {
+          "q": "2027년은 어떤 동물의 해인가요?",
+          "options": [
+            "양",
+            "호랑이",
+            "용"
+          ],
+          "answer": 0,
+          "why": "2027년 정미년은 양의 해예요."
+        },
+        {
+          "q": "서울시는 모두 몇 곳에서 해맞이 행사를 여나요?",
+          "options": [
+            "3곳",
+            "12곳",
+            "15곳"
+          ],
+          "answer": 2,
+          "why": "산 12곳과 공원 3곳, 모두 15곳이에요."
+        }
+      ],
+      "think": "새해 첫 해를 보면서 소원을 하나 빈다면, 어떤 소원을 빌고 싶나요?",
+      "sources": [
+        {
+          "name": "SBS Biz",
+          "url": "https://biz.sbs.co.kr/amp/article/20000354368"
+        },
+        {
+          "name": "뉴스와",
+          "url": "https://www.news-wa.com/amp/travel/tour-info/2026/11/23/20261123500036"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "호기심",
+    "other": "curiosity",
+    "meaning": "새롭거나 모르는 것을 알고 싶어 하는 마음. The feeling of wanting to know or learn something new.",
+    "example": "호기심이 많은 원숭이는 어려운 문제도 풀어 보고 싶어 해요."
+  },
+  "fact": {
+    "lang": "ko",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "이번 실험에서 원숭이들은 한 마리가 1,500번씩 게임을 했어요. 그래도 몇몇은 쉬운 게임보다 어려운 게임을 더 좋아했어요!"
+  }
+}
