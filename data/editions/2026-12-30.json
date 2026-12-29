@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "id": "sideways-galaxy",
+      "lang": "en",
+      "section": "Space",
+      "place": "Virgo Cluster, deep space",
+      "minutes": 3,
+      "emoji": "🌌",
+      "emoji2": "🔭",
+      "title": "Hubble finds a galaxy whose middle spins sideways!",
+      "teaser": "The centre of galaxy NGC 4698 turns at a right angle to the rest of it.",
+      "paragraphs": [
+        "The Hubble Space [[telescope]] took a new picture of a [[galaxy]] called NGC 4698. It is about 55 million light-years away, in a part of the sky called Virgo.",
+        "Most spiral galaxies are like a flat, spinning plate. But in NGC 4698, the bulge in the middle sticks out at a [[right angle]] to the flat disk. The stars and gas near the centre spin the other way, sideways!",
+        "Only a handful of spiral galaxies like this are known. This one has another oddity too. Its spiral arms show up best near the outside edge, where they make a shape like a ring.",
+        "So what happened? Scientists think gas and stars from outside the galaxy may have gathered near its middle and made a second, tilted disk. A long tail of hydrogen gas hints that NGC 4698 once crashed into a smaller galaxy and joined with it.",
+        "In the very centre is a giant black hole, millions of times heavier than our Sun. It is still slowly pulling in gas and growing."
+      ],
+      "words": {
+        "telescope": {
+          "word": "telescope",
+          "say": "TEL-uh-skope",
+          "ko": "망원경: 멀리 있는 것을 크고 가깝게 보여 주는 도구",
+          "en": "A tool that makes faraway things look bigger and closer.",
+          "example": "We looked at the Moon through a telescope."
+        },
+        "galaxy": {
+          "word": "galaxy",
+          "say": "GAL-ux-ee",
+          "ko": "은하: 아주 많은 별과 가스, 먼지가 모인 거대한 무리",
+          "en": "A huge group of billions of stars, gas and dust.",
+          "example": "Our Sun is one star in the Milky Way galaxy."
+        },
+        "right angle": {
+          "word": "right angle",
+          "say": "RITE ANG-gul",
+          "ko": "직각: 두 선이 'ㄴ'자처럼 만나서 생기는 각",
+          "en": "The square corner you get when two lines meet like the letter L.",
+          "example": "The corner of a book is a right angle."
+        }
+      },
+      "idea": {
+        "id": "what-is-a-galaxy",
+        "title": "What is a galaxy?",
+        "text": [
+          "A **galaxy** is a giant family of stars, gas and dust held together by gravity. Our Sun lives in a galaxy called the **Milky Way**.",
+          "Galaxies come in different shapes. **Spiral** galaxies look like flat pinwheels with curly arms. **Elliptical** galaxies look like round or egg-shaped blobs. Some galaxies have no clear shape at all.",
+          "Light from galaxies is so far away that it takes millions of years to reach us. So when we look at them, we see them as they were long ago."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "Our Sun is in a galaxy called the Milky Way.",
+              "answer": true,
+              "why": "The Sun is one of billions of stars in the Milky Way."
+            },
+            {
+              "text": "All galaxies have exactly the same shape.",
+              "answer": false,
+              "why": "Some are spirals, some are round blobs, and some have no clear shape."
+            },
+            {
+              "text": "Gravity holds the stars in a galaxy together.",
+              "answer": true,
+              "why": "Gravity pulls the stars, gas and dust into one family."
+            },
+            {
+              "text": "Most of NGC 4698 spins sideways, but its middle spins normally.",
+              "answer": false,
+              "why": "It's the other way round: the middle spins sideways."
+            }
+          ],
+          "done": "Star explorer! 🚀"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Which telescope took the picture?",
+          "options": [
+            "Hubble",
+            "A phone camera",
+            "A school telescope"
+          ],
+          "answer": 0,
+          "why": "The Hubble Space Telescope took the new picture."
+        },
+        {
+          "q": "What is strange about the middle of NGC 4698?",
+          "options": [
+            "It is empty",
+            "It spins sideways",
+            "It is made of ice"
+          ],
+          "answer": 1,
+          "why": "The stars and gas near the centre spin at a right angle to the disk."
+        },
+        {
+          "q": "What hints that the galaxy once joined with a smaller one?",
+          "options": [
+            "A ring of ice",
+            "A bright new star",
+            "A long tail of hydrogen gas"
+          ],
+          "answer": 2,
+          "why": "Scientists think the hydrogen tail shows a crash with a smaller galaxy."
+        }
+      ],
+      "think": "If you could fly a spaceship to NGC 4698, what would you most want to look at first?",
+      "sources": [
+        {
+          "name": "ScienceDaily (NASA)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
+        }
+      ]
+    },
+    {
+      "id": "bazley-buzzer-beater",
+      "lang": "ko",
+      "section": "스포츠",
+      "place": "서울 잠실",
+      "minutes": 3,
+      "emoji": "🏀",
+      "emoji2": "⏱️",
+      "title": "26.5m 슛이 쏙! 프로농구 역사상 가장 먼 버저비터",
+      "teaser": "현대모비스 베즐리가 코트 반대편 가까이에서 던진 공이 그대로 들어갔어요.",
+      "paragraphs": [
+        "27일 서울 잠실학생체육관에서 프로농구 울산 현대모비스와 서울 SK가 경기를 했어요. 3쿼터가 끝나는 [[버저]]가 울리는 순간, 현대모비스의 다리우스 베즐리 선수가 공을 던졌어요.",
+        "공은 무려 26.5m를 날아가서 골대에 쏙 들어갔어요! 이렇게 시간이 끝나는 순간에 던져서 들어간 슛을 [[버저비터]]라고 해요.",
+        "이 슛은 우리나라 프로농구 역사상 가장 먼 버저비터가 됐어요. 그전 [[기록]]은 2001년에 조동현 선수가 넣은 25m 슛이었어요. 25년 만에 기록이 깨진 거예요.",
+        "베즐리 선수는 이날 18점을 넣고, 튕겨 나온 공도 17개나 잡았어요. 현대모비스는 SK를 86대 79로 이겼어요.",
+        "현대모비스는 지금 10개 팀 가운데 꼴찌예요. 그래도 이 승리로 두 경기 연속으로 진 것을 끝냈어요. 끝까지 포기하지 않으면 멋진 순간이 찾아오기도 해요!"
+      ],
+      "words": {
+        "버저": {
+          "word": "버저",
+          "ko": "경기 시간이 끝났다고 '삐-' 하고 알려 주는 소리를 내는 장치",
+          "en": "Buzzer: the machine that makes a loud sound when game time runs out.",
+          "example": "버저가 울리자 선수들이 모두 멈췄어요."
+        },
+        "버저비터": {
+          "word": "버저비터",
+          "ko": "경기 시간이 끝나는 순간에 던져서 들어간 슛",
+          "en": "Buzzer-beater: a shot thrown just as time runs out that goes in.",
+          "example": "형이 동네 농구에서 버저비터를 넣어서 우리 팀이 이겼어요."
+        },
+        "기록": {
+          "word": "기록",
+          "ko": "지금까지 가장 잘하거나 가장 많이 한 결과",
+          "en": "Record: the best or biggest result so far.",
+          "example": "누나가 줄넘기 100번으로 우리 반 기록을 세웠어요."
+        }
+      },
+      "idea": {
+        "id": "basketball-scoring",
+        "title": "농구에서 점수는 어떻게 얻을까요?",
+        "text": [
+          "농구에서는 공을 상대 팀 골대에 넣으면 점수를 얻어요. 그런데 어디에서 던졌는지에 따라 점수가 달라요.",
+          "바닥에 그려진 둥근 **3점 선** 안쪽에서 넣으면 **2점**, 3점 선 바깥에서 넣으면 **3점**이에요. 반칙을 당해서 아무도 막지 않고 던지는 **자유투**는 한 개에 **1점**이에요.",
+          "베즐리 선수의 26.5m 슛은 3점 선보다 훨씬 멀리서 던졌으니까 3점이 됐어요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "몇 점일까요?",
+          "choices": [
+            "1점",
+            "2점",
+            "3점"
+          ],
+          "items": [
+            {
+              "text": "자유투를 넣었어요",
+              "answer": "1점"
+            },
+            {
+              "text": "골대 바로 밑에서 넣었어요",
+              "answer": "2점"
+            },
+            {
+              "text": "3점 선 바깥에서 넣었어요",
+              "answer": "3점"
+            },
+            {
+              "text": "3점 선 안쪽에서 점프해서 넣었어요",
+              "answer": "2점"
+            },
+            {
+              "text": "26.5m 멀리서 던져 넣었어요",
+              "answer": "3점"
+            }
+          ],
+          "done": "농구 박사 등장! 🏀"
+        }
+      },
+      "quiz": [
+        {
+          "q": "베즐리 선수의 버저비터는 몇 m 거리였나요?",
+          "options": [
+            "5m",
+            "15m",
+            "26.5m"
+          ],
+          "answer": 2,
+          "why": "공이 26.5m를 날아가 들어갔어요."
+        },
+        {
+          "q": "그전 가장 먼 버저비터 기록은 몇 m였나요?",
+          "options": [
+            "25m",
+            "10m",
+            "30m"
+          ],
+          "answer": 0,
+          "why": "2001년 조동현 선수의 25m 슛이 그전 기록이었어요."
+        },
+        {
+          "q": "경기는 어떻게 끝났나요?",
+          "options": [
+            "SK가 이겼어요",
+            "현대모비스가 86대 79로 이겼어요",
+            "비겼어요"
+          ],
+          "answer": 1,
+          "why": "현대모비스가 86대 79로 이겼어요."
+        }
+      ],
+      "think": "경기 시간이 1초 남았을 때 공을 잡는다면, 어떻게 하고 싶나요?",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924941"
+        }
+      ]
+    },
+    {
+      "id": "egg-prices-fall",
+      "lang": "en",
+      "section": "Money",
+      "place": "United States",
+      "minutes": 3,
+      "emoji": "🥚",
+      "emoji2": "🐔",
+      "title": "Eggs got much cheaper this year, and may drop a bit more",
+      "teaser": "In America, eggs fell in price more than anything else people buy.",
+      "paragraphs": [
+        "A couple of years ago, eggs in the United States became very expensive. Their price was highest in March 2025.",
+        "Why? A bird illness made many chickens sick, so farms had fewer hens laying eggs. When there are fewer eggs but people still want the same amount, the price goes up.",
+        "Now the chicken [[flocks|flock]] have grown back. With more eggs in the shops, prices came down again. Over the past year, eggs dropped by 11.8 [[percent]]. That was a bigger drop than any other thing that the government checks in its list of prices.",
+        "The US Department of Agriculture made a [[forecast]] for next year. It thinks egg prices will fall by another 2.5 percent in 2027. That is a much smaller drop than this year's.",
+        "Other things may get a little cheaper in 2027 too, like coffee, because farms in Brazil grew a record amount of coffee beans."
+      ],
+      "words": {
+        "flock": {
+          "word": "flock",
+          "say": "FLOK",
+          "ko": "무리: 함께 모여 사는 새나 양의 떼",
+          "en": "A group of birds or sheep that live together.",
+          "example": "A flock of geese flew over our school."
+        },
+        "percent": {
+          "word": "percent",
+          "say": "per-SENT",
+          "ko": "퍼센트: 100을 기준으로 얼마나 되는지 나타내는 말",
+          "en": "A way to say how many out of 100.",
+          "example": "Fifty percent of the pizza is half of it."
+        },
+        "forecast": {
+          "word": "forecast",
+          "say": "FOR-kast",
+          "ko": "예측: 앞으로 어떻게 될지 미리 짐작해서 말하는 것",
+          "en": "A guess about what will happen in the future, based on facts.",
+          "example": "The forecast says it will snow tomorrow."
+        }
+      },
+      "idea": {
+        "id": "supply-and-demand",
+        "title": "Why do prices go up and down?",
+        "text": [
+          "**Supply** is how much of something there is to sell. **Demand** is how much people want to buy it.",
+          "When supply goes down but people still want just as much, the price usually goes **up**. When supply goes back up, the price usually comes **down**.",
+          "That is what happened with eggs: fewer hens meant fewer eggs and higher prices, and more hens meant cheaper eggs again."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "Will the price probably go up or down?",
+          "choices": [
+            "Price goes up",
+            "Price goes down"
+          ],
+          "items": [
+            {
+              "text": "Many hens get sick and lay fewer eggs.",
+              "answer": "Price goes up"
+            },
+            {
+              "text": "Farms in Brazil grow a record amount of coffee.",
+              "answer": "Price goes down"
+            },
+            {
+              "text": "A storm ruins half of the apple trees.",
+              "answer": "Price goes up"
+            },
+            {
+              "text": "The chicken flocks grow back.",
+              "answer": "Price goes down"
+            },
+            {
+              "text": "Everyone suddenly wants the same new toy, but there are only a few.",
+              "answer": "Price goes up"
+            }
+          ],
+          "done": "Market master! 📈"
+        }
+      },
+      "quiz": [
+        {
+          "q": "Why did eggs become so expensive?",
+          "options": [
+            "A bird illness meant fewer hens",
+            "Eggs got bigger",
+            "People stopped eating eggs"
+          ],
+          "answer": 0,
+          "why": "Sick chickens meant fewer eggs, so the price went up."
+        },
+        {
+          "q": "How much did egg prices drop over the past year?",
+          "options": [
+            "2.5 percent",
+            "50 percent",
+            "11.8 percent"
+          ],
+          "answer": 2,
+          "why": "Eggs dropped by 11.8 percent."
+        },
+        {
+          "q": "What is the forecast for egg prices in 2027?",
+          "options": [
+            "They will double",
+            "They will fall by about 2.5 percent",
+            "Eggs will be free"
+          ],
+          "answer": 1,
+          "why": "The Department of Agriculture thinks they will fall by another 2.5 percent."
+        }
+      ],
+      "think": "If you ran a bakery and eggs got cheaper, what would you do with the money you saved?",
+      "sources": [
+        {
+          "name": "Money.com",
+          "url": "https://money.com/things-getting-cheaper-2027/"
+        }
+      ]
+    },
+    {
+      "id": "kids-picture-books",
+      "lang": "ko",
+      "section": "문화",
+      "place": "서울 중구",
+      "minutes": 3,
+      "emoji": "📚",
+      "emoji2": "🐯",
+      "title": "어린이 작가들이 만든 그림책, 오늘까지 전시해요",
+      "teaser": "서울 중구 어린이들이 진짜 작가와 함께 자기만의 그림책을 만들었어요.",
+      "paragraphs": [
+        "서울 중구의 어린이들이 직접 만든 그림책을 중구교육지원센터에서 전시하고 있어요. 전시는 오늘, 12월 30일까지 열려요.",
+        "어린이들은 그림책 작가 선생님과 함께 이야기를 생각하고, 글을 쓰고, 그림도 그렸어요. 자기가 상상한 이야기나 겪은 일로 만든 책도 있고, 옛이야기인 [[전래동화]]를 새롭게 바꾼 책도 있어요.",
+        "'인기스타 호랑이'는 '호랑이와 곶감' 이야기를 바꿨어요. 곶감을 먹고 신나게 춤추던 호랑이가 자기 [[재능]]을 발견하고 서커스단에 들어가요!",
+        "'임금님 귀는 당나귀 귀'를 바꾼 책도 있어요. 이 책에서는 임금님 귀를 뗐다 붙였다 할 수 있어요. 비밀을 알게 된 모자 장수는 임금님과 속담 퀴즈를 한대요.",
+        "전시장에서는 옛이야기를 내 이야기로 바꿔 써 보는 체험도 할 수 있어요. 앞서 19일에는 어린이 작가들이 가족 앞에서 자기 책을 소개하고, 펼치면 그림이 [[입체]]로 튀어나오는 팝업 카드도 함께 만들었어요."
+      ],
+      "words": {
+        "전래동화": {
+          "word": "전래동화",
+          "ko": "옛날부터 사람들 사이에 전해 내려오는 어린이 이야기",
+          "en": "Folk tale: a children's story passed down from long ago.",
+          "example": "할머니는 잠들기 전에 전래동화를 들려주셨어요."
+        },
+        "재능": {
+          "word": "재능",
+          "ko": "어떤 일을 잘할 수 있는 타고난 힘",
+          "en": "Talent: being naturally good at doing something.",
+          "example": "동생은 그림 그리는 재능이 있어요."
+        },
+        "입체": {
+          "word": "입체",
+          "ko": "길이, 너비, 높이가 있어서 앞으로 튀어나와 보이는 모양",
+          "en": "3D: a shape that has height and seems to pop out.",
+          "example": "입체 안경을 쓰니 영화 속 공룡이 튀어나오는 것 같았어요."
+        }
+      },
+      "idea": {
+        "id": "story-structure",
+        "title": "이야기는 어떻게 만들어질까요?",
+        "text": [
+          "좋은 이야기에는 보통 **처음**, **가운데**, **끝**이 있어요. 처음에는 누가, 언제, 어디에 있는지 알려 줘요.",
+          "가운데에서는 문제가 생기거나 신나는 일이 벌어져요. 끝에서는 그 일이 어떻게 풀렸는지 알려 줘요.",
+          "옛이야기를 바꿀 때도 이 틀을 써요. 인물이나 일어나는 일을 바꾸면, 같은 이야기도 완전히 새로운 이야기가 돼요."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "'인기스타 호랑이' 이야기를 순서대로 놓아 보세요.",
+          "items": [
+            "호랑이가 곶감을 맛있게 먹어요.",
+            "신이 난 호랑이가 춤을 춰요.",
+            "호랑이가 자기에게 춤 재능이 있다는 걸 알게 돼요.",
+            "호랑이가 서커스단에 들어가요."
+          ],
+          "done": "멋진 이야기꾼이에요! ✏️"
+        }
+      },
+      "quiz": [
+        {
+          "q": "어린이들은 누구와 함께 그림책을 만들었나요?",
+          "options": [
+            "그림책 작가 선생님",
+            "야구 선수",
+            "요리사"
+          ],
+          "answer": 0,
+          "why": "그림책 작가 선생님과 함께 만들었어요."
+        },
+        {
+          "q": "'인기스타 호랑이'의 호랑이는 마지막에 어디에 들어가나요?",
+          "options": [
+            "동물원",
+            "학교",
+            "서커스단"
+          ],
+          "answer": 2,
+          "why": "춤 재능을 발견하고 서커스단에 들어가요."
+        },
+        {
+          "q": "전시는 언제까지 열리나요?",
+          "options": [
+            "1월 31일",
+            "12월 30일",
+            "3월 1일"
+          ],
+          "answer": 1,
+          "why": "12월 30일까지 열려요."
+        }
+      ],
+      "think": "좋아하는 옛이야기 하나를 바꾼다면, 주인공에게 어떤 새로운 일이 생기게 하고 싶나요?",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924779"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "galaxy",
+    "other": "은하",
+    "meaning": "A huge group of billions of stars, gas and dust held together by gravity. 아주 많은 별과 가스, 먼지가 모인 거대한 무리.",
+    "example": "Hubble took a picture of a galaxy whose middle spins sideways."
+  },
+  "fact": {
+    "lang": "en",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "The Virgo Cluster, where galaxy NGC 4698 lives, is the closest big group of galaxies to us, and it holds more than a thousand galaxies!"
+  }
+}
