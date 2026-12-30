@@ -72,11 +72,14 @@ different story.
 
 **Output**
 - Follow the shape of `data/editions/2026-12-19.json` exactly.
-- Save the draft as `/mnt/project-files/news-drafts/YYYY-MM-DD.json`. If that folder isn't available,
-  say so in the message to Sung and list each story's source article, so the same paper can be
-  rebuilt and checked after he approves.
-- Run `node scripts/validate.mjs /mnt/project-files/news-drafts/YYYY-MM-DD.json` (from a clone of
-  this repo) and fix every problem it lists.
+- Write the draft to a file in your own workspace, for example `draft.json`, and run
+  `node scripts/validate.mjs draft.json` (from a clone of this repo). Fix every problem it lists.
+- Save the validated draft, unchanged, to the project's memory at
+  `/channel_private/news-drafts/YYYY-MM-DD.json` with `memory_write`, then read it back once to check
+  it saved. This is the copy the morning publish uses: a scheduled run's workspace isn't kept, and
+  `/mnt/project-files` isn't available to scheduled runs. If the save fails, say so in the message to
+  Sung and list each story's source article, so the same paper can be rebuilt and checked after he
+  approves.
 - Do **not** publish, commit or push. The draft waits for Sung.
 
 **Message to Sung** (short): the date, then each story as one line (EN/한, headline, one sentence on
@@ -84,11 +87,18 @@ what it's about, source name), the Big Ideas, and a closing question asking whet
 
 ## 2. Publishing (only after Sung approves, in his own words)
 
-```
-git clone https://github.com/sh90210/news && cd news
-node scripts/publish.mjs /mnt/project-files/news-drafts/YYYY-MM-DD.json
-git add data && git commit -m "Paper for YYYY-MM-DD" && git push origin main
-```
+1. Clone the repo: `git clone https://github.com/sh90210/news && cd news`.
+2. Read `/channel_private/news-drafts/YYYY-MM-DD.json` with `memory_read`. Drop its first line
+   (`[updated: …] [version: …]`) and write the rest, unchanged, to `draft.json` in the clone.
+3. Run:
+   ```
+   node scripts/validate.mjs draft.json && node scripts/publish.mjs draft.json
+   git add data && git commit -m "Paper for YYYY-MM-DD" && git push origin main
+   ```
+4. After the push, delete the memory copy with `memory_delete`, so drafts don't pile up.
+
+If the memory copy is missing, rebuild the paper from the sources in the nightly message, validate
+it, and publish it as above.
 
 GitHub Pages updates within a couple of minutes. If Sung asks for a change, edit the draft, run the
 validator again and show him the changed lines before publishing. If he doesn't approve, nothing is
