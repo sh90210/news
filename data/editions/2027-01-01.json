@@ -1,0 +1,469 @@
+{
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "id": "liverpool-comeback",
+      "lang": "en",
+      "section": "Sports",
+      "place": "Birmingham, England",
+      "minutes": 3,
+      "emoji": "⚽",
+      "emoji2": "🔴",
+      "title": "Two goals down, then five goals up! Liverpool's big comeback",
+      "teaser": "Liverpool were losing 2-0 at Aston Villa, but they won 5-2.",
+      "paragraphs": [
+        "On Wednesday, Liverpool played Aston Villa at Villa Park, Villa's home ground in England. It was one of the last Premier League games of 2026.",
+        "Villa started brilliantly. Pau Torres scored, and then John McGinn scored a [[penalty]]. After 26 minutes, Villa were winning 2-0.",
+        "Then the game changed. Villa's Tyrone Mings made a wild tackle on Alexis Mac Allister. The [[referee]] checked the video and showed Mings a [[red card]], so Villa had to play with only 10 players.",
+        "Liverpool kept attacking. Trey Nyoni scored their first goal. In the second half, Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz all scored too. Liverpool won 5-2!",
+        "It was a Premier League first. No team had ever been two goals behind in an away game and then won by three goals. The loss also ended Villa's run of 13 games without losing."
+      ],
+      "words": {
+        "penalty": {
+          "word": "penalty",
+          "say": "PEN-ul-tee",
+          "ko": "페널티킥: 반칙을 당한 팀이 골대 앞에서 공을 한 번 차는 것",
+          "en": "A free shot at goal given when the other team breaks a rule near its goal.",
+          "example": "She scored the penalty and her team cheered."
+        },
+        "referee": {
+          "word": "referee",
+          "say": "ref-uh-REE",
+          "ko": "심판: 경기에서 규칙을 지키는지 살피고 결정하는 사람",
+          "en": "The person who makes sure players follow the rules in a game.",
+          "example": "The referee blew the whistle to start the game."
+        },
+        "red card": {
+          "word": "red card",
+          "say": "RED KARD",
+          "ko": "레드카드: 큰 반칙을 한 선수를 경기장 밖으로 내보내는 빨간 카드",
+          "en": "A card that sends a player off the field for a very bad foul.",
+          "example": "After the red card, the player walked off the pitch."
+        }
+      },
+      "idea": {
+        "id": "yellow-and-red-cards",
+        "title": "Yellow cards and red cards",
+        "text": [
+          "In soccer, the referee carries two cards. A **yellow card** is a warning: \"Be careful, that was not OK.\"",
+          "A **red card** means the player must leave the game straight away. Nobody can come on to take their place, so the team plays with one player fewer for the rest of the match.",
+          "Two yellow cards in the same game add up to a red card. Playing with 10 against 11 is much harder, because there is more space for the other team."
+        ],
+        "activity": {
+          "type": "truefalse",
+          "prompt": "True or false?",
+          "items": [
+            {
+              "text": "A yellow card is a warning.",
+              "answer": true,
+              "why": "Yellow means: be careful, don't do that again."
+            },
+            {
+              "text": "After a red card, another player can come on to replace the one sent off.",
+              "answer": false,
+              "why": "The team has to play with one player fewer."
+            },
+            {
+              "text": "Two yellow cards in one game make a red card.",
+              "answer": true,
+              "why": "The second yellow sends the player off."
+            },
+            {
+              "text": "Villa played with 10 players after Mings got a red card.",
+              "answer": true,
+              "why": "Mings was sent off, so Villa had 10 players left."
+            }
+          ],
+          "done": "Top referee! 🟨🟥"
+        }
+      },
+      "quiz": [
+        {
+          "q": "What was the score after 26 minutes?",
+          "options": [
+            "Liverpool 2, Villa 0",
+            "Villa 2, Liverpool 0",
+            "0-0"
+          ],
+          "answer": 1,
+          "why": "Torres and McGinn had scored, so Villa led 2-0."
+        },
+        {
+          "q": "Why did Villa have only 10 players?",
+          "options": [
+            "A player got tired",
+            "A player went home early",
+            "Tyrone Mings got a red card"
+          ],
+          "answer": 2,
+          "why": "Mings was sent off for a wild tackle on Mac Allister."
+        },
+        {
+          "q": "What was the final score?",
+          "options": [
+            "Villa 2, Liverpool 5",
+            "Villa 3, Liverpool 2",
+            "Villa 2, Liverpool 2"
+          ],
+          "answer": 0,
+          "why": "Liverpool scored five goals in a row and won 5-2."
+        }
+      ],
+      "think": "If your team was losing 2-0, what would you say to your teammates to cheer them up?",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614"
+        },
+        {
+          "name": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/top-four-race/news/how-liverpool-rewrote-premier-league-history-in-villa-win_612139.html"
+        }
+      ]
+    },
+    {
+      "id": "year-of-sheep-exhibit",
+      "lang": "ko",
+      "section": "문화",
+      "place": "서울 종로구",
+      "minutes": 3,
+      "emoji": "🐑",
+      "emoji2": "🏛️",
+      "title": "새해는 양의 해! 박물관에서 양을 만나요",
+      "teaser": "국립민속박물관이 2027년 양띠 해를 맞아 양 이야기 전시를 열었어요.",
+      "paragraphs": [
+        "오늘부터 2027년, 양의 해가 시작돼요! 서울 종로구 국립민속박물관은 양띠 해를 맞아 '함께해, 양! 멀고도 가까운 양 이야기'라는 [[전시]]를 열었어요. 전시는 3월 1일까지 해요.",
+        "이 박물관은 2002년부터 해마다 그해의 띠 동물 전시를 열어 왔어요. 이번이 26번째예요. 양과 관련된 물건 104점을 볼 수 있어요.",
+        "양은 [[십이지]]의 여덟 번째 동물이에요. 1977년에 그린 양 그림에는 붉은 옷을 입고 머리에 뿔이 난 양이 나와요. 옛사람들은 양을 나쁜 기운을 막아 주는 [[수호신]]으로 여기기도 했어요.",
+        "재미있는 옛이야기도 있어요. 이성계가 꿈에서 뿔과 꼬리가 떨어진 양을 봤대요. 무학대사는 양(羊) 글자에서 뿔과 꼬리 획을 떼면 왕(王) 글자가 된다며, 왕이 될 꿈이라고 풀이했어요.",
+        "다른 나라의 양 문화도 소개해요. 숫양 뿔로 만든 이스라엘의 악기, 우즈베키스탄의 양털 카펫이 있어요. 도장을 찍어 새해 [[연하장]]을 만들고, 양 가족 사진 찍는 곳에서 사진도 찍을 수 있어요."
+      ],
+      "words": {
+        "전시": {
+          "word": "전시",
+          "ko": "여러 가지 물건을 차려 놓고 사람들에게 보여 주는 것",
+          "en": "Exhibition: putting things out for people to come and see.",
+          "example": "미술관에서 공룡 그림 전시를 봤어요."
+        },
+        "십이지": {
+          "word": "십이지",
+          "ko": "해마다 차례로 돌아오는 열두 동물. 띠를 정할 때 써요",
+          "en": "The 12 zodiac animals that take turns, one for each year.",
+          "example": "우리 가족은 십이지 동물이 모두 달라요."
+        },
+        "수호신": {
+          "word": "수호신",
+          "ko": "사람이나 마을을 지켜 준다고 믿는 신",
+          "en": "Guardian spirit: a spirit people believe protects them.",
+          "example": "옛날 마을 사람들은 큰 나무를 마을의 수호신이라고 믿었어요."
+        },
+        "연하장": {
+          "word": "연하장",
+          "ko": "새해를 축하하며 보내는 카드",
+          "en": "New Year's card: a card you send to say Happy New Year.",
+          "example": "할아버지께 새해 연하장을 써서 보냈어요."
+        }
+      },
+      "idea": {
+        "id": "twelve-zodiac-animals",
+        "title": "열두 띠는 어떻게 돌아갈까요?",
+        "text": [
+          "**띠**는 태어난 해를 열두 동물로 나타낸 거예요. 쥐, 소, 호랑이, 토끼, 용, 뱀, 말, 양, 원숭이, 닭, 개, 돼지 차례로 해마다 하나씩 돌아와요.",
+          "열두 동물이 한 바퀴 다 돌면 다시 처음부터 시작해요. 그래서 같은 띠는 **12년마다** 다시 와요. 2027년이 양의 해니까, 다음 양의 해는 2039년이에요.",
+          "2026년은 말의 해였고, 2027년은 그다음 동물인 양의 해예요."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "해마다 돌아오는 띠 동물을 순서대로 놓아 보세요.",
+          "items": [
+            "2024년: 용",
+            "2025년: 뱀",
+            "2026년: 말",
+            "2027년: 양",
+            "2028년: 원숭이"
+          ],
+          "done": "띠 박사 탄생! 🐑"
+        }
+      },
+      "quiz": [
+        {
+          "q": "양은 십이지의 몇 번째 동물인가요?",
+          "options": [
+            "첫 번째",
+            "여덟 번째",
+            "열두 번째"
+          ],
+          "answer": 1,
+          "why": "양은 십이지의 여덟 번째 동물이에요."
+        },
+        {
+          "q": "양(羊) 글자에서 뿔과 꼬리 획을 떼면 어떤 글자가 되나요?",
+          "options": [
+            "왕(王)",
+            "산(山)",
+            "물(水)"
+          ],
+          "answer": 0,
+          "why": "무학대사는 양 글자에서 뿔과 꼬리를 떼면 왕 글자가 된다고 풀이했어요."
+        },
+        {
+          "q": "이 전시는 언제까지 하나요?",
+          "options": [
+            "1월 1일",
+            "12월 31일",
+            "3월 1일"
+          ],
+          "answer": 2,
+          "why": "전시는 2027년 3월 1일까지 열려요."
+        }
+      ],
+      "think": "내가 양띠 해 연하장을 만든다면, 양을 어떤 모습으로 그리고 싶나요?",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927659"
+        }
+      ]
+    },
+    {
+      "id": "tiny-fossil-flower",
+      "lang": "en",
+      "section": "Science",
+      "place": "Kansas, United States",
+      "minutes": 3,
+      "emoji": "🌸",
+      "emoji2": "🪨",
+      "title": "A flower smaller than a grain of rice was hiding in a rock for 100 million years",
+      "teaser": "Scientists found it by accident while scanning an old rock with X-rays.",
+      "paragraphs": [
+        "Scientists have found a tiny [[fossil]] flower inside a rock. It is about 100 million years old, from the time of the dinosaurs!",
+        "The rock was dug up in Kansas, in the United States, more than 130 years ago. It is kept at the Smithsonian [[museum]] in Washington. A scientist named Steven Manchester borrowed it to study a different fossil flower. Then he spotted a surprise.",
+        "The flower itself rotted away long ago. It left a tiny hollow space in the rock, shaped just like the flower. Scientists used a special X-ray scanner to make a 3D picture of the hollow, and then turned it into a model of the flower.",
+        "The flower is no more than 1.5 millimetres tall. That is smaller than a grain of rice! It has its parts in threes: three [[petals|petal]], three outer leaf-like parts and six [[stamens|stamen]], in two groups of three.",
+        "Many flowers today, like lilies, also have parts in threes. This tiny flower is the oldest one ever found with that pattern. It looks most like a kind of fan palm that has died out."
+      ],
+      "words": {
+        "fossil": {
+          "word": "fossil",
+          "say": "FOSS-ul",
+          "ko": "화석: 아주 오래전 생물의 몸이나 흔적이 돌 속에 남은 것",
+          "en": "What is left in rock of a plant or animal from very long ago.",
+          "example": "We saw a fossil of a fish at the museum."
+        },
+        "museum": {
+          "word": "museum",
+          "say": "myoo-ZEE-um",
+          "ko": "박물관: 오래되거나 귀한 물건을 모아 두고 보여 주는 곳",
+          "en": "A building that keeps and shows old or special things.",
+          "example": "The museum has a giant dinosaur skeleton."
+        },
+        "petal": {
+          "word": "petal",
+          "say": "PET-ul",
+          "ko": "꽃잎: 꽃을 이루는 얇고 색깔 있는 잎",
+          "en": "One of the soft, colourful parts of a flower.",
+          "example": "The rose has red petals."
+        },
+        "stamen": {
+          "word": "stamen",
+          "say": "STAY-men",
+          "ko": "수술: 꽃 속에서 꽃가루를 만드는 부분",
+          "en": "The part of a flower that makes pollen.",
+          "example": "The bee got yellow pollen from the stamen."
+        }
+      },
+      "idea": {
+        "id": "how-fossils-form",
+        "title": "How does a fossil form?",
+        "text": [
+          "A **fossil** is what is left of a living thing from long, long ago. It can be a bone, a shell, a leaf, or even just its shape pressed into rock.",
+          "Most living things rot away when they die. But if mud or sand covers them quickly, the mud can slowly harden into **rock** around them.",
+          "Sometimes the plant or animal rots away and leaves a hollow space shaped like it. That's what happened to the tiny flower, and scientists used X-rays to see the shape."
+        ],
+        "activity": {
+          "type": "order",
+          "prompt": "Put the steps in order: how the tiny flower became a fossil.",
+          "items": [
+            "A tiny flower falls into soft mud.",
+            "More mud covers the flower.",
+            "Over a very long time, the mud hardens into rock.",
+            "The flower rots away and leaves a flower-shaped hollow.",
+            "Scientists scan the rock with X-rays and find the shape."
+          ],
+          "done": "Fossil hunter! 🦕"
+        }
+      },
+      "quiz": [
+        {
+          "q": "How old is the fossil flower?",
+          "options": [
+            "About 100 years",
+            "About 100 million years",
+            "About 1,000 years"
+          ],
+          "answer": 1,
+          "why": "It is about 100 million years old."
+        },
+        {
+          "q": "How did scientists see the flower?",
+          "options": [
+            "They broke the rock open",
+            "They used a magnifying glass",
+            "They used an X-ray scanner to make a 3D picture"
+          ],
+          "answer": 2,
+          "why": "A special X-ray scanner made a 3D picture of the flower-shaped hollow."
+        },
+        {
+          "q": "How many petals does the tiny flower have?",
+          "options": [
+            "Three",
+            "Five",
+            "Ten"
+          ],
+          "answer": 0,
+          "why": "Its parts come in threes, including three petals."
+        }
+      ],
+      "think": "If you could look inside any rock with an X-ray scanner, what would you hope to find?",
+      "sources": [
+        {
+          "name": "ScienceDaily (Florida Museum of Natural History)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+        }
+      ]
+    },
+    {
+      "id": "new-year-child-support",
+      "lang": "ko",
+      "section": "경제",
+      "place": "세종",
+      "minutes": 3,
+      "emoji": "💰",
+      "emoji2": "🎒",
+      "title": "새해에는 나라가 어린이 가족을 더 도와줘요",
+      "teaser": "0~12세 어린이가 있는 집에 매달 돈을 주고, 방과 후 이용권도 4학년까지 받아요.",
+      "paragraphs": [
+        "새해가 되면 나라의 여러 제도가 달라져요. 대통령 직속 인구전략위원회가 '2027년 꼭 챙겨야 할 인구정책 22선'을 발표했어요. 아이를 키우는 가족을 돕는 내용이 많아요.",
+        "먼저 [[아동기본수당]]이 생겨요. 7월부터 0살에서 12살까지의 어린이가 있는 가정에 매달 20만 원을 줘요. 나라가 정한 우대지역에 사는 어린이는 매달 30만 원을 받아요.",
+        "이 돈은 절반은 현금으로, 나머지 절반은 [[지역화폐]] 등으로 줘요. 지역화폐는 우리 동네 가게에서 쓸 수 있는 돈이라서, 동네 가게들도 함께 힘을 얻을 수 있어요.",
+        "초등학생을 위한 소식도 있어요. 1년에 50만 원어치 방과 후 프로그램을 들을 수 있는 [[이용권]]을 지금까지는 3학년만 받았어요. 앞으로는 3학년과 4학년이 함께 받아요.",
+        "이 밖에도 결혼한 부부에게 100만 원, 첫째 아기를 낳은 가족에게 적어도 1000만 원을 주는 제도도 새로 생겨요."
+      ],
+      "words": {
+        "아동기본수당": {
+          "word": "아동기본수당",
+          "ko": "나라가 어린이를 키우는 가정에 정해진 날마다 주는 돈",
+          "en": "Child allowance: money the government gives regularly to families raising children.",
+          "example": "아동기본수당으로 동생의 겨울 외투를 샀어요."
+        },
+        "지역화폐": {
+          "word": "지역화폐",
+          "ko": "정해진 지역 안의 가게에서만 쓸 수 있는 돈",
+          "en": "Local money: money you can spend only at shops in your own area.",
+          "example": "엄마는 지역화폐로 동네 빵집에서 빵을 샀어요."
+        },
+        "이용권": {
+          "word": "이용권",
+          "ko": "어떤 것을 쓰거나 들을 수 있게 해 주는 표",
+          "en": "Voucher or pass: a ticket that lets you use or join something.",
+          "example": "수영장 이용권이 있어서 방학 동안 수영을 배웠어요."
+        }
+      },
+      "idea": {
+        "id": "what-are-taxes",
+        "title": "나라의 돈은 어디서 올까요?",
+        "text": [
+          "나라가 학교를 짓고, 도로를 만들고, 소방차를 사는 데는 아주 많은 돈이 들어요. 이 돈은 대부분 사람들이 나라에 내는 **세금**으로 마련해요.",
+          "사람들은 일해서 번 돈이나 물건을 살 때 낸 돈의 일부를 세금으로 내요. 나라는 이 돈을 모아서 모두에게 필요한 일에 써요.",
+          "어린이 가족을 돕는 수당과 이용권도 이렇게 모은 나라의 돈으로 줘요."
+        ],
+        "activity": {
+          "type": "sort",
+          "prompt": "누구의 돈으로 할까요?",
+          "choices": [
+            "나라의 돈(세금)",
+            "우리 가족의 돈"
+          ],
+          "items": [
+            {
+              "text": "동네 초등학교 새 건물 짓기",
+              "answer": "나라의 돈(세금)"
+            },
+            {
+              "text": "내가 먹을 아이스크림 사기",
+              "answer": "우리 가족의 돈"
+            },
+            {
+              "text": "불을 끄는 소방차 사기",
+              "answer": "나라의 돈(세금)"
+            },
+            {
+              "text": "내 새 운동화 사기",
+              "answer": "우리 가족의 돈"
+            },
+            {
+              "text": "찻길과 횡단보도 만들기",
+              "answer": "나라의 돈(세금)"
+            }
+          ],
+          "done": "경제 박사 등장! 💰"
+        }
+      },
+      "quiz": [
+        {
+          "q": "아동기본수당은 몇 살까지의 어린이가 대상인가요?",
+          "options": [
+            "5살까지",
+            "12살까지",
+            "18살까지"
+          ],
+          "answer": 1,
+          "why": "0살부터 12살까지의 어린이가 대상이에요."
+        },
+        {
+          "q": "아동기본수당은 언제부터 주나요?",
+          "options": [
+            "7월부터",
+            "1월 1일부터",
+            "12월부터"
+          ],
+          "answer": 0,
+          "why": "7월부터 시작해요."
+        },
+        {
+          "q": "방과 후 프로그램 이용권은 앞으로 몇 학년이 받나요?",
+          "options": [
+            "1학년만",
+            "6학년만",
+            "3학년과 4학년"
+          ],
+          "answer": 2,
+          "why": "3학년만 받던 이용권을 이제 3학년과 4학년이 함께 받아요."
+        }
+      ],
+      "think": "방과 후 프로그램을 하나 고를 수 있다면, 어떤 걸 배우고 싶나요?",
+      "sources": [
+        {
+          "name": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122414065821245"
+        },
+        {
+          "name": "위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1186691"
+        }
+      ]
+    }
+  ],
+  "word": {
+    "word": "십이지",
+    "other": "the 12 zodiac animals",
+    "meaning": "해마다 차례로 돌아오는 열두 동물. The 12 animals that take turns, one for each year.",
+    "example": "양은 십이지의 여덟 번째 동물이에요."
+  },
+  "fact": {
+    "lang": "ko",
+    "title": "Did you know? · 알고 있었나요?",
+    "text": "옛사람들은 양을 뿔이 있는 염소처럼 생각해서, 양띠를 '염소띠'라고도 불렀대요!"
+  }
+}
